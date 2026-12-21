@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "date": "2026-12-21",
   "fileCount": 83,
-  "totalBytes": 702875,
+  "totalBytes": 702881,
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.md",
@@ -37,8 +37,8 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 1086,
-      "sha256": "c07e0eadd04ab9cc95de8856a17dec26184a7ee1f396145d5d302725258100ab"
+      "bytes": 1092,
+      "sha256": "98713fe41bfca964f7ca1773739ce6024762bb32942ae99676b9c307e021fc45"
     },
     {
       "path": "README.md",
