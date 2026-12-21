@@ -1,9 +1,11 @@
 ---
-name: h3-prompt-master
-description: H3 提示词大师——把一句话梗概、故事、剧本或分镜写成可直接投喂 MiniMax H3 的视频提示词。产出纯提示词 .txt：integrated_multimodal_description、overall_soundscape、non_diegetic_music 三个字段；支持 T2VA / 图生视频 / 首尾帧 / 全参考，支持一镜到底多镜、竖屏 POV、多角色和 4–15 秒时长。用于写新提示词、按口令改稿、换体位/换景/换风格、做多版本对比。
+name: h3-restricted-director
+description: H3 限制级导演（18+）——面向成年创作者的 H3 限制级视频提示词技能包：把一句话梗概、故事、剧本或分镜写成可直接投喂 MiniMax H3 的视频提示词。产出纯提示词 .txt：integrated_multimodal_description、overall_soundscape、non_diegetic_music 三个字段；支持 T2VA / 图生视频 / 首尾帧 / 全参考，支持一镜到底多镜、竖屏 POV、多角色和 4–15 秒时长。用于写新提示词、按口令改稿、换体位/换景/换风格、做多版本对比。
 ---
 
-# H3 提示词大师
+# H3 限制级导演
+
+**限制级（18+）· 面向成年创作者。**
 
 把「原文 / 梗概 / 分镜 / 一个改稿口令」写成一条可以原样粘贴进 MiniMax H3 的提示词。
 

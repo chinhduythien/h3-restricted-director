@@ -1,9 +1,9 @@
 {
-  "name": "h3-prompt-master",
+  "name": "h3-restricted-director",
   "version": "1.0.0",
   "date": "2026-12-21",
   "fileCount": 83,
-  "totalBytes": 702514,
+  "totalBytes": 702875,
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.md",
@@ -24,6 +24,41 @@
       "path": ".gitignore",
       "bytes": 158,
       "sha256": "420700906ee9253962df2f84de1d255213377acf10c959bc57ec7b29e91aa4f0"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 537,
+      "sha256": "0b9f3888952810660107ba15864a32b1a1c6ad15f7740b43b405aaabf309b88d"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 900,
+      "sha256": "8cb3b94b41906adcb47d00b08bb4be11b13d2136a5487463166c8fffe121704d"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1086,
+      "sha256": "c07e0eadd04ab9cc95de8856a17dec26184a7ee1f396145d5d302725258100ab"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5469,
+      "sha256": "64bdfcb72ddc124976e23d6ecf8958b1461e0dbf204f6d9d88d35d59a8c30366"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 7277,
+      "sha256": "2086dfbcb0e5c7c8edbbcc1a39a66cdf5002f444288a466e38a56f22e7d04aff"
+    },
+    {
+      "path": "VERSION.txt",
+      "bytes": 136,
+      "sha256": "b9317530c04b282ccb2ab00287af9cd66855eba77c384b24e29d18e96fb68ddb"
+    },
+    {
+      "path": "assets/director-assistant-V2/SKILL.md",
+      "bytes": 19525,
+      "sha256": "600f83ea78f19587b82d8881b0a3f43c8bebb36da077f2bfad98412734cdeb00"
     },
     {
       "path": "assets/director-assistant-V2/references/acting-library.md",
@@ -121,9 +156,19 @@
       "sha256": "338e53555ea5c412fc4eab989ab9628749f31952dfa8a8167f4704417c5b6b18"
     },
     {
-      "path": "assets/director-assistant-V2/SKILL.md",
-      "bytes": 19525,
-      "sha256": "600f83ea78f19587b82d8881b0a3f43c8bebb36da077f2bfad98412734cdeb00"
+      "path": "assets/h3-brief-selector/ENGINEERING.md",
+      "bytes": 3978,
+      "sha256": "94a88cd57c9fc48c4eea9b0eded384643d30c020c57b24c63756af1d5944614d"
+    },
+    {
+      "path": "assets/h3-brief-selector/QA.md",
+      "bytes": 3529,
+      "sha256": "3a04f512e31675de32e3a0d49a5837a8c342816181914bc4712a822dc8fda0ee"
+    },
+    {
+      "path": "assets/h3-brief-selector/README.md",
+      "bytes": 5710,
+      "sha256": "66964a90828655c1773d099788b6a336087d8c1e2f3c0d9c7a94359e7a608ae0"
     },
     {
       "path": "assets/h3-brief-selector/app.py",
@@ -139,11 +184,6 @@
       "path": "assets/h3-brief-selector/data/options.json",
       "bytes": 104282,
       "sha256": "1e43b7aeb88d1ea5a7bdac611a48436885e750bdf6fccda1fd25859640785183"
-    },
-    {
-      "path": "assets/h3-brief-selector/ENGINEERING.md",
-      "bytes": 3978,
-      "sha256": "94a88cd57c9fc48c4eea9b0eded384643d30c020c57b24c63756af1d5944614d"
     },
     {
       "path": "assets/h3-brief-selector/exports/H3-午后书房·手忙系L5-20261220-235506.txt",
@@ -169,16 +209,6 @@
       "path": "assets/h3-brief-selector/launcher.vbs",
       "bytes": 3220,
       "sha256": "19fb54659e4b46c8d2a50e70c17eb6b6445f08d04d3d788d92691428c25a1474"
-    },
-    {
-      "path": "assets/h3-brief-selector/QA.md",
-      "bytes": 3529,
-      "sha256": "3a04f512e31675de32e3a0d49a5837a8c342816181914bc4712a822dc8fda0ee"
-    },
-    {
-      "path": "assets/h3-brief-selector/README.md",
-      "bytes": 5710,
-      "sha256": "66964a90828655c1773d099788b6a336087d8c1e2f3c0d9c7a94359e7a608ae0"
     },
     {
       "path": "assets/h3-brief-selector/runtime-path.txt",
@@ -246,6 +276,11 @@
       "sha256": "c867a163274cc4d56f26e18c59a94ecb908301b0eaa73970c473c04b9d6d850f"
     },
     {
+      "path": "assets/h3-prompt-writing/SKILL.md",
+      "bytes": 2623,
+      "sha256": "a7000443588ca3f145e3b3fd8900f14e0325dc460bd811268fac89a9dc8e56d0"
+    },
+    {
       "path": "assets/h3-prompt-writing/agents/openai.yaml",
       "bytes": 240,
       "sha256": "7770c9d784b7251ab882ee29a738219a3f01811e57ba7fc7822fa83eb8438c1a"
@@ -261,44 +296,19 @@
       "sha256": "1e574f356716ad55612247ffb7bbccbcdb484ad96599d63c7dca1af186b1fab7"
     },
     {
-      "path": "assets/h3-prompt-writing/SKILL.md",
-      "bytes": 2623,
-      "sha256": "a7000443588ca3f145e3b3fd8900f14e0325dc460bd811268fac89a9dc8e56d0"
-    },
-    {
       "path": "assets/限制级创作大纲-可枚举清单.md",
       "bytes": 30825,
       "sha256": "b856fc85a3fc32040fe7fd3285d39a8e6ab764d5fba46f15b619476438ca0616"
     },
     {
-      "path": "CHANGELOG.md",
-      "bytes": 531,
-      "sha256": "584f35857c3c09306279c1ec2cdc1f2f53eb82c91d719e35354faa95678cf098"
-    },
-    {
-      "path": "CONTRIBUTING.md",
-      "bytes": 900,
-      "sha256": "8cb3b94b41906adcb47d00b08bb4be11b13d2136a5487463166c8fffe121704d"
-    },
-    {
-      "path": "LICENSE",
-      "bytes": 1086,
-      "sha256": "c07e0eadd04ab9cc95de8856a17dec26184a7ee1f396145d5d302725258100ab"
-    },
-    {
-      "path": "README.md",
-      "bytes": 5292,
-      "sha256": "320fcf6e023e0a672a47e5062f650e27ac711cd8fa24715b314d97b1f00a8b68"
-    },
-    {
       "path": "references/01-H3提示词写作法.md",
       "bytes": 7786,
-      "sha256": "b25a689170233e59e801584f4195c3133bd05a7c34d20e14d323e03d34fd55c3"
+      "sha256": "43765b56af2ed5a76dac6fe9dcadf240c55d24ac11d25e71949efa258d455452"
     },
     {
       "path": "references/02-Brief输入模板.md",
-      "bytes": 3448,
-      "sha256": "b16e7e6e08c6fe8ddde88513eabe19d426a2953b71610c8c685fd0d5ee1f26a7"
+      "bytes": 3449,
+      "sha256": "10e41011128fd44bf447b02b50eb0f11d30b10729b6fdd206c2b5f97abe31b77"
     },
     {
       "path": "references/03-逐项检查清单.md",
@@ -311,19 +321,9 @@
       "sha256": "f76c992317c272f2bfe66764e2e827d026d365033bbf741c2e23807993a4a7ed"
     },
     {
-      "path": "SKILL.md",
-      "bytes": 7147,
-      "sha256": "4071711d954bceac6db88b66a4223184c175c72fbd4a7ce3034540dc5393764a"
-    },
-    {
-      "path": "VERSION.txt",
-      "bytes": 128,
-      "sha256": "311693a587ddfc3d472ab6dfba0ef4b397931d8365d4ca547f9cfcdc8fc1de28"
-    },
-    {
       "path": "使用说明书.md",
-      "bytes": 8934,
-      "sha256": "69e1d932390ccc76dea829970b36c2618a415c7cd4bafed0dc6708cdbf7092ca"
+      "bytes": 8973,
+      "sha256": "e1059967e22eebb09c253570b381739d024f552e29dd181763db907867ed7455"
     },
     {
       "path": "示例库/H3-林小雨·酒店逆光-v10-自慰旁观-15s.txt",
