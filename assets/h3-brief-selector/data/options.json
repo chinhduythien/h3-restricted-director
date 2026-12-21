@@ -1,0 +1,3429 @@
+{
+  "app": {
+    "name": "H3 限制级 Brief 选择器",
+    "shortName": "H3 限制级 Brief",
+    "version": "2.0.1",
+    "tagline": "把脑子想不到的，全摆到你眼前——选完就是一条能开工的限制级 brief。",
+    "kicker": "DIRECTOR-ASSISTANT · 限制级 BRIEF STUDIO",
+    "offline": "本地运行 · 无模型 · 无 API · 无网络请求"
+  },
+  "groups": [
+    {
+      "key": "goal",
+      "step": "01",
+      "title": "这是什么活",
+      "hint": "先定任务类型，brief 的句式骨架会跟着变。",
+      "kind": "cards",
+      "default": "new",
+      "options": [
+        {
+          "value": "new",
+          "label": "从故事设计",
+          "desc": "只有故事或梗概：从叙事、镜头一路设计到 H3 提示词。",
+          "badge": "默认"
+        },
+        {
+          "value": "adapt",
+          "label": "剧本 / 分镜转写",
+          "desc": "已有剧本或分镜，原文照转成 H3 视频提示词。"
+        },
+        {
+          "value": "refine",
+          "label": "保留骨架的优化",
+          "desc": "不换剧情骨架，只把拍法、细节和质感优化到位。"
+        },
+        {
+          "value": "redesign",
+          "label": "重新设计",
+          "desc": "叙事组织和调度全部重来，不靠改名词冒充新方案。"
+        },
+        {
+          "value": "patch",
+          "label": "局部修改",
+          "desc": "只改点名的镜头和句子，其他一字不动。"
+        },
+        {
+          "value": "continuity",
+          "label": "连续性修复",
+          "desc": "只修切点、朝向、位置、泪痕这类接不上的地方。"
+        },
+        {
+          "value": "vfx",
+          "label": "特效升级",
+          "desc": "只升级气流、粒子、能量、流体、烟火或物理破坏。"
+        }
+      ]
+    },
+    {
+      "key": "heat",
+      "step": "01",
+      "title": "强度档位 · L1–L7",
+      "hint": "先定做到哪一步：选哪级就只到哪级，不自动加高一档。默认 L5——想要更狠就往上点 L6 / L7。",
+      "kind": "cards",
+      "default": "L5",
+      "options": [
+        {
+          "value": "L1",
+          "label": "L1 · 暗示着装 Suggestive Clothing",
+          "desc": "内衣、薄纱、敞开的外袍、微比基尼、围裙、丝袜、乳胶；靠贴合、透、姿态、眼神。"
+        },
+        {
+          "value": "L2",
+          "label": "L2 · 裸体或部分裸露 Nude or Partial Nude",
+          "desc": "全裸或衣料移开后露胸、臀、生殖器；只摆姿势，无玩具接触、无性行为。"
+        },
+        {
+          "value": "L3",
+          "label": "L3 · 明确展示 Explicit Display",
+          "desc": "解剖无遮挡，主动展示：开腿、镜子、自拍、近景、公共风险。"
+        },
+        {
+          "value": "L4",
+          "label": "L4 · 玩具即将使用 Toy Anticipation or Implied Play",
+          "desc": "成人玩具或场景道具在身侧 / 衣下 / 旁边，还没用（暗示、即将）。"
+        },
+        {
+          "value": "L5",
+          "label": "L5 · 明确外部刺激 Explicit External Stimulation",
+          "desc": "手指、震动棒、花洒、夹子、磨蹭表面等明确接触：说清谁的手、触点、力度、反应；不推断插入。",
+          "badge": "默认"
+        },
+        {
+          "value": "L6",
+          "label": "L6 · 明确插入 Explicit Penetration",
+          "desc": "明确插入：假阳具、肛塞、珠串、阴茎、绑带、幻想附肢 / 机器；说清双方、类型、方向、还剩多少、姿势。"
+        },
+        {
+          "value": "L7",
+          "label": "L7 · 多人复合 Complex Partnered or Multi-Adult Act",
+          "desc": "两人或以上，多动作；先固定每个人的位置和角色，每人一个主动作。"
+        }
+      ]
+    },
+    {
+      "key": "play",
+      "step": "01",
+      "title": "主玩法 · 8 族 42 目",
+      "hint": "只选一个主玩法。选「由导演代选」= 按强度档配一个最稳的；拿不准就点这里。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "play01",
+          "label": "1. Controlled nude display — 受控裸体展示（暴露与展示）：主动摆好姿势把身体朝镜头展示：开腿坐、仰躺全身、站姿展示、背身回眸",
+          "desc": "主动摆好姿势把身体朝镜头展示：开腿坐、仰躺全身、站姿展示、背身回眸"
+        },
+        {
+          "value": "play02",
+          "label": "1. Partial reveal — 部分裸露（暴露与展示）：把衣服掀起、拉开、解拉链、拉到一边，或让衣物挂在一侧肢体上",
+          "desc": "把衣服掀起、拉开、解拉链、拉到一边，或让衣物挂在一侧肢体上"
+        },
+        {
+          "value": "play03",
+          "label": "1. Conceal-and-reveal — 半遮半露（暴露与展示）：手、扇子、毛巾、床单、书或前景物遮住局部；遮挡物要手持或贴住身体，不许浮空打码",
+          "desc": "手、扇子、毛巾、床单、书或前景物遮住局部；遮挡物要手持或贴住身体，不许浮空打码"
+        },
+        {
+          "value": "play04",
+          "label": "1. Mirror, selfie, or live display — 镜子 / 自拍 / 直播展示（暴露与展示）：用手机、镜子、相机或监视器给出第二个角度或制造录影情境",
+          "desc": "用手机、镜子、相机或监视器给出第二个角度或制造录影情境"
+        },
+        {
+          "value": "play05",
+          "label": "1. Public-risk exposure — 公共风险暴露（暴露与展示）：独自入镜，但可能被通道、街、阳台、窗、电梯门、公园视线或海滩看见",
+          "desc": "独自入镜，但可能被通道、街、阳台、窗、电梯门、公园视线或海滩看见"
+        },
+        {
+          "value": "play06",
+          "label": "2. Breast or nipple stimulation — 乳房 / 乳头刺激（单人刺激）：一只手或双手揉、挤、托、捏；夹子或链子也可代替一只手",
+          "desc": "一只手或双手揉、挤、托、捏；夹子或链子也可代替一只手"
+        },
+        {
+          "value": "play07",
+          "label": "2. External genital stimulation — 外生殖器刺激（单人刺激）：手指、跳蛋、按摩棒、花洒或软质穿戴物做外部接触",
+          "desc": "手指、跳蛋、按摩棒、花洒或软质穿戴物做外部接触"
+        },
+        {
+          "value": "play08",
+          "label": "2. Penetrative toy play — 插入式玩具（单人刺激）：假阳具、肛塞或珠串的明确插入或就位——只在点名该强度时写",
+          "desc": "假阳具、肛塞或珠串的明确插入或就位——只在点名该强度时写"
+        },
+        {
+          "value": "play09",
+          "label": "2. Toy riding or mounted play — 骑乘玩具（单人刺激）：吸盘假阳具、鞍形玩具或固定好的成人玩具，跪、跨坐或坐上去",
+          "desc": "吸盘假阳具、鞍形玩具或固定好的成人玩具，跪、跨坐或坐上去"
+        },
+        {
+          "value": "play10",
+          "label": "2. Grinding and friction — 磨蹭摩擦（单人刺激）：顶住枕头、折叠床品、大腿、家具边或隔着衣服的玩具，靠体重压磨",
+          "desc": "顶住枕头、折叠床品、大腿、家具边或隔着衣服的玩具，靠体重压磨"
+        },
+        {
+          "value": "play11",
+          "label": "2. Anal toy display — 肛塞展示（单人刺激）：肛塞或珠串戴着、拿在身前或按强度半拔出；后侧或四分之三构图",
+          "desc": "肛塞或珠串戴着、拿在身前或按强度半拔出；后侧或四分之三构图"
+        },
+        {
+          "value": "play12",
+          "label": "3. Penetrative intercourse — 插入式性交（双人/多人）：六种体位 family：面对面躺 / 后入 / 骑乘 / 面对面坐 / 站立 / 侧躺",
+          "desc": "六种体位 family：面对面躺 / 后入 / 骑乘 / 面对面坐 / 站立 / 侧躺"
+        },
+        {
+          "value": "play13",
+          "label": "3. Oral stimulation — 口部刺激（双人/多人）：口交：写清谁给谁、口部接触状态、头部方向、扶持的手",
+          "desc": "口交：写清谁给谁、口部接触状态、头部方向、扶持的手"
+        },
+        {
+          "value": "play14",
+          "label": "3. Manual stimulation — 手部刺激（双人/多人）：手交、指交、互摸或辅助玩具：写清手是谁的、触点在哪",
+          "desc": "手交、指交、互摸或辅助玩具：写清手是谁的、触点在哪"
+        },
+        {
+          "value": "play15",
+          "label": "3. Breast, thigh, and foot stimulation — 乳房 / 大腿 / 足部刺激（双人/多人）：乳交、腿交、足交或股间：让施压的身体部位和双方姿态可见",
+          "desc": "乳交、腿交、足交或股间：让施压的身体部位和双方姿态可见"
+        },
+        {
+          "value": "play16",
+          "label": "3. Kissing and body contact — 接吻与身体接触（双人/多人）：亲吻、压胸、磨蹭、舔乳、坐脸、大腿贴蹭或身体崇拜",
+          "desc": "亲吻、压胸、磨蹭、舔乳、坐脸、大腿贴蹭或身体崇拜"
+        },
+        {
+          "value": "play17",
+          "label": "3. Multi-adult composition — 多人构图（双人/多人）：每位成人先定位置和角色，每人一个主动作；中景或远景",
+          "desc": "每位成人先定位置和角色，每人一个主动作；中景或远景"
+        },
+        {
+          "value": "play18",
+          "label": "3. Relationship overlays — 关系叠层（双人/多人）：成年乱伦 / NTR / 校园角色扮演 / 催眠睡眠 / 非自愿虚构 / 幻想异种——须点名才走",
+          "desc": "成年乱伦 / NTR / 校园角色扮演 / 催眠睡眠 / 非自愿虚构 / 幻想异种——须点名才走"
+        },
+        {
+          "value": "play19",
+          "label": "4. Self-bondage presentation — 自我束缚（束缚）：预先扣好的手铐、装饰绳、项圈或松绑具，画面里只有一个人",
+          "desc": "预先扣好的手铐、装饰绳、项圈或松绑具，画面里只有一个人"
+        },
+        {
+          "value": "play20",
+          "label": "4. Wrist or ankle restraint — 腕 / 踝束缚（束缚）：手铐、绳或丝带连到床柱、床头、栏杆、立柱或分腿杠，露出锚点和受力方向",
+          "desc": "手铐、绳或丝带连到床柱、床头、栏杆、立柱或分腿杠，露出锚点和受力方向"
+        },
+        {
+          "value": "play21",
+          "label": "4. Shibari-style body framing — 绳缚造型（束缚）：绳绕躯干、胸、髋或大腿，塑出身形并框住裸露部位",
+          "desc": "绳绕躯干、胸、髋或大腿，塑出身形并框住裸露部位"
+        },
+        {
+          "value": "play22",
+          "label": "4. Blindfold, gag, collar, or leash overlay — 眼罩 / 口塞 / 项圈 / 牵绳（束缚）：只选一样控制配件；单人场景的牵绳要可见地系在固定处",
+          "desc": "只选一样控制配件；单人场景的牵绳要可见地系在固定处"
+        },
+        {
+          "value": "play23",
+          "label": "4. Suspension or hogtie — 悬吊或反弓缚（束缚）：只在点名时用：画出支撑线或锚点、身体朝向、被束的四肢",
+          "desc": "只在点名时用：画出支撑线或锚点、身体朝向、被束的四肢"
+        },
+        {
+          "value": "play24",
+          "label": "5. Clamp play — 夹子玩法（合意粗暴叠层）：乳头夹等专用外夹制造局部张力，可带链、小重物或铃铛",
+          "desc": "乳头夹等专用外夹制造局部张力，可带链、小重物或铃铛"
+        },
+        {
+          "value": "play25",
+          "label": "5. Spanking or paddle play — 打屁股 / 拍板（合意粗暴叠层）：俯身于床、凳、沙发扶手或腿上，用拍板、手或短鞭；可见轻度红痕",
+          "desc": "俯身于床、凳、沙发扶手或腿上，用拍板、手或短鞭；可见轻度红痕"
+        },
+        {
+          "value": "play26",
+          "label": "5. Flogger, crop, or light whip display — 散鞭 / 短鞭 / 轻鞭展示（合意粗暴叠层）：手持、搁在一旁或轻接触；写清谁拿、接触位置、轻微表面反应",
+          "desc": "手持、搁在一旁或轻接触；写清谁拿、接触位置、轻微表面反应"
+        },
+        {
+          "value": "play27",
+          "label": "5. Rough restraint — 粗暴束缚（合意粗暴叠层）：用力压住手腕、压身、咬、抓或拉紧绳——只限明确成人的合意场面",
+          "desc": "用力压住手腕、压身、咬、抓或拉紧绳——只限明确成人的合意场面"
+        },
+        {
+          "value": "play28",
+          "label": "6. Shower, rain, pool, or bath — 淋浴 / 雨 / 泳池 / 沐浴（湿/液体）：以水为主要环境机制：打湿头发、皮肤、衣料、玻璃、瓷砖与反光",
+          "desc": "以水为主要环境机制：打湿头发、皮肤、衣料、玻璃、瓷砖与反光"
+        },
+        {
+          "value": "play29",
+          "label": "6. Saliva or arousal cues — 唾液 / 爱液提示（湿/液体）：少量可见反应：写清来源与流向，不要为加重口而堆液体",
+          "desc": "少量可见反应：写清来源与流向，不要为加重口而堆液体"
+        },
+        {
+          "value": "play30",
+          "label": "6. Milk or lactation theme — 奶 / 哺乳主题（湿/液体）：配厨房、农场、围裙、杯子或挤奶意象；象征奶与真哺乳要分清",
+          "desc": "配厨房、农场、围裙、杯子或挤奶意象；象征奶与真哺乳要分清"
+        },
+        {
+          "value": "play31",
+          "label": "6. Urination or other fluid play — 排尿或其它液体玩法（湿/液体）：只在点名时加：写来源、方向、落点、受影响的表面和反光",
+          "desc": "只在点名时加：写来源、方向、落点、受影响的表面和反光"
+        },
+        {
+          "value": "play32",
+          "label": "7. Lingerie reveal — 内衣展示（情色衣物）：蕾丝文胸、丁字裤、吊带袜、长袜、透视连体衣、开裆或开杯内衣",
+          "desc": "蕾丝文胸、丁字裤、吊带袜、长袜、透视连体衣、开裆或开杯内衣"
+        },
+        {
+          "value": "play33",
+          "label": "7. Nude under outerwear — 外衣下全裸（情色衣物）：外套、睡袍、夹克、毛衣或衬衫还穿着，里面没穿内衣；用开襟或衣摆证明",
+          "desc": "外套、睡袍、夹克、毛衣或衬衫还穿着，里面没穿内衣；用开襟或衣摆证明"
+        },
+        {
+          "value": "play34",
+          "label": "7. Transparent or wet clothing — 透明 / 湿衣（情色衣物）：写清衣料材质和透出什么；湿布贴身、变深或反光",
+          "desc": "写清衣料材质和透出什么；湿布贴身、变深或反光"
+        },
+        {
+          "value": "play35",
+          "label": "7. Apron-only, bunny, latex, or role outfit — 仅围裙 / 兔女郎 / 乳胶 / 角色装（情色衣物）：只用一个能认出来的服装机制，别混入不相干的制服或配件",
+          "desc": "只用一个能认出来的服装机制，别混入不相干的制服或配件"
+        },
+        {
+          "value": "play36",
+          "label": "8. Mirror — 镜子（记录与视角叠层）：借镜面给出一个保持一致的第二个角度",
+          "desc": "借镜面给出一个保持一致的第二个角度"
+        },
+        {
+          "value": "play37",
+          "label": "8. Phone selfie — 手机自拍（记录与视角叠层）：一只手拿手机，另一只手揭衣或触碰；写清手机是谁的手",
+          "desc": "一只手拿手机，另一只手揭衣或触碰；写清手机是谁的手"
+        },
+        {
+          "value": "play38",
+          "label": "8. Live stream — 直播（记录与视角叠层）：监视器、环形灯、聊天屏光或三脚架交代正在录；画外不加入观众",
+          "desc": "监视器、环形灯、聊天屏光或三脚架交代正在录；画外不加入观众"
+        },
+        {
+          "value": "play39",
+          "label": "8. POV — POV 主观视角（记录与视角叠层）：每只可见的手都要属于在场的成人；单人 POV 不能出现别人的手",
+          "desc": "每只可见的手都要属于在场的成人；单人 POV 不能出现别人的手"
+        },
+        {
+          "value": "play40",
+          "label": "8. Close-up — 特写（记录与视角叠层）：给夹子、手指、玩具接触或衣物位移用",
+          "desc": "给夹子、手指、玩具接触或衣物位移用"
+        },
+        {
+          "value": "play41",
+          "label": "8. Medium full-body — 中景全身（记录与视角叠层）：单人玩法 + 房间环境",
+          "desc": "单人玩法 + 房间环境"
+        },
+        {
+          "value": "play42",
+          "label": "8. Wide — 远景（记录与视角叠层）：暴露风险 + 环境",
+          "desc": "暴露风险 + 环境"
+        }
+      ]
+    },
+    {
+      "key": "overlay",
+      "step": "01",
+      "title": "叠层 · 至多 1 个（可不加）",
+      "hint": "主玩法之外只叠 1 个兼容叠层：合意粗暴（3–6 级上叠：紧缚、乳夹、拍打、轻鞭）、湿 / 液体、情色衣物、记录视角、束缚。",
+      "kind": "select",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "— 不加叠层 —"
+        },
+        {
+          "value": "rough",
+          "label": "Consensual Rough Overlay · 合意粗暴（L3–L6 上叠：紧缚 / 乳夹 / 拍打 / 轻鞭，只留暂时表面痕）"
+        },
+        {
+          "value": "bondage",
+          "label": "Bondage and Restrained Display · 束缚（自缚 / 腕踝 / 绳缚 / 口塞 / 悬吊）"
+        },
+        {
+          "value": "wet",
+          "label": "Wet and Fluid Themes · 湿 / 液体（淋浴 / 雨 / 池 / 唾液 / 乳汁 / 潮吹）"
+        },
+        {
+          "value": "clothes",
+          "label": "Erotic Clothing Play · 情色衣物（内衣 / 外衣下裸 / 透湿衣 / 围裙 / 乳胶 / 角色装）"
+        },
+        {
+          "value": "record",
+          "label": "Recording and Perspective Overlays · 记录与视角（镜 / 手机 / 直播 / POV / 特写）"
+        },
+        {
+          "value": "other",
+          "label": "其它叠层 — 写在【补充】里"
+        }
+      ]
+    },
+    {
+      "key": "scene",
+      "step": "02",
+      "title": "场景 · 24 类",
+      "hint": "24 个场景大类，从 01-场景主题.md 原表。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "scene01",
+          "label": "01 · 🏠 室内私密场景"
+        },
+        {
+          "value": "scene02",
+          "label": "02 · 🛁 洗浴/温泉场景（日本AV核心！）"
+        },
+        {
+          "value": "scene03",
+          "label": "03 · 🏫 学校场景（JAV核心主题）"
+        },
+        {
+          "value": "scene04",
+          "label": "04 · 💼 职场空间（OL/职女系列）"
+        },
+        {
+          "value": "scene05",
+          "label": "05 · 🚃 公共交通/交通工具场景"
+        },
+        {
+          "value": "scene06",
+          "label": "06 · 🛒 商业/服务场所"
+        },
+        {
+          "value": "scene07",
+          "label": "07 · 🎬 AV拍摄/制作场景（日本特有！）"
+        },
+        {
+          "value": "scene08",
+          "label": "08 · 🎌 日式风俗/夜生活"
+        },
+        {
+          "value": "scene09",
+          "label": "09 · 🏡 和风传统空间"
+        },
+        {
+          "value": "scene10",
+          "label": "10 · 🏥 医疗/护理场景"
+        },
+        {
+          "value": "scene11",
+          "label": "11 · 🏘️ 居住/社区场景"
+        },
+        {
+          "value": "scene12",
+          "label": "12 · 🏞️ 户外/露出场景"
+        },
+        {
+          "value": "scene13",
+          "label": "13 · 🔒 监禁/密室场景"
+        },
+        {
+          "value": "scene14",
+          "label": "14 · 🚨 公共场所/街头系列"
+        },
+        {
+          "value": "scene15",
+          "label": "15 · 🏢 都市建筑/写字楼系列"
+        },
+        {
+          "value": "scene16",
+          "label": "16 · 🎪 娱乐场所系列"
+        },
+        {
+          "value": "scene17",
+          "label": "17 · 🍽️ 餐饮/包厢系列"
+        },
+        {
+          "value": "scene18",
+          "label": "18 · ✈️ 交通枢纽/旅途系列"
+        },
+        {
+          "value": "scene19",
+          "label": "19 · 🏪 学校/教育设施系列"
+        },
+        {
+          "value": "scene20",
+          "label": "20 · 🔞 成人场所/特殊行业系列"
+        },
+        {
+          "value": "scene21",
+          "label": "21 · 🗼 特殊空间/不可能空间"
+        },
+        {
+          "value": "scene22",
+          "label": "22 · 📸 其他日本AV常见场景"
+        },
+        {
+          "value": "scene23",
+          "label": "23 · 🚐 魔术镜号/特殊车辆（JAV独有）"
+        },
+        {
+          "value": "scene24",
+          "label": "24 · 🖥️ 影像编辑室/导演审片室（AV制作场景）"
+        }
+      ]
+    },
+    {
+      "key": "theme",
+      "step": "02",
+      "title": "主题 / 角色 · 39 类",
+      "hint": "39 个主题角色大类，从 01-场景主题.md 原表。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "theme01",
+          "label": "01 · 💔 人妻/出轨系列"
+        },
+        {
+          "value": "theme02",
+          "label": "02 · 👩‍💼 OL/职场系列"
+        },
+        {
+          "value": "theme03",
+          "label": "03 · 📚 教师/学生系列"
+        },
+        {
+          "value": "theme04",
+          "label": "04 · 🏥 护士/医疗系列"
+        },
+        {
+          "value": "theme05",
+          "label": "05 · 🎀 女仆/制服系列"
+        },
+        {
+          "value": "theme06",
+          "label": "06 · 👩 熟女/人母系列"
+        },
+        {
+          "value": "theme07",
+          "label": "07 · 🌿 素人/女友系列"
+        },
+        {
+          "value": "theme08",
+          "label": "08 · 👁️ 痴汉/NTR系列"
+        },
+        {
+          "value": "theme09",
+          "label": "09 · ⛓️ 凌辱/调教系列"
+        },
+        {
+          "value": "theme10",
+          "label": "10 · ♨️ 温泉/旅行系列"
+        },
+        {
+          "value": "theme11",
+          "label": "11 · 👭 姐妹/亲属系列"
+        },
+        {
+          "value": "theme12",
+          "label": "12 · ⭐ 偶像/艺人系列"
+        },
+        {
+          "value": "theme13",
+          "label": "13 · 🌙 风俗/夜生活系列"
+        },
+        {
+          "value": "theme14",
+          "label": "14 · 💫 特殊状态系列"
+        },
+        {
+          "value": "theme15",
+          "label": "15 · 👥 多人系列"
+        },
+        {
+          "value": "theme16",
+          "label": "16 · 🪞 魔术镜系列（JAV独有）"
+        },
+        {
+          "value": "theme17",
+          "label": "17 · 🏨 同居/出差NTR系列"
+        },
+        {
+          "value": "theme18",
+          "label": "18 · 📋 AV面试/试镜系列"
+        },
+        {
+          "value": "theme19",
+          "label": "19 · 👸 逆NTR/逆强暴系列"
+        },
+        {
+          "value": "theme20",
+          "label": "20 · 🌸 女同/百合系列"
+        },
+        {
+          "value": "theme21",
+          "label": "21 · 🪢 紧缚/和式SM系列"
+        },
+        {
+          "value": "theme22",
+          "label": "22 · 👀 寝取/被寝取系列"
+        },
+        {
+          "value": "theme23",
+          "label": "23 · 💊 媚药/迷奸系列"
+        },
+        {
+          "value": "theme24",
+          "label": "24 · 💀 胁迫/敲诈系列"
+        },
+        {
+          "value": "theme25",
+          "label": "25 · 🍺 泥醉/酒后系列"
+        },
+        {
+          "value": "theme26",
+          "label": "26 · 💦 中出/怀孕系列"
+        },
+        {
+          "value": "theme27",
+          "label": "27 · 😵 口交深喉系列"
+        },
+        {
+          "value": "theme28",
+          "label": "28 · 🤤 颜射系列"
+        },
+        {
+          "value": "theme29",
+          "label": "29 · 😈 痴女系列"
+        },
+        {
+          "value": "theme30",
+          "label": "30 · 🏕️ 放置/野外系列（JAV经典暴露主题）"
+        },
+        {
+          "value": "theme31",
+          "label": "31 · 👁️ 露出/偷窥系列"
+        },
+        {
+          "value": "theme32",
+          "label": "32 · 💤 睡眠/无意识系列"
+        },
+        {
+          "value": "theme33",
+          "label": "33 · 🌙 幻想/梦境系列"
+        },
+        {
+          "value": "theme34",
+          "label": "34 · 🦶 恋足/特殊部位系列"
+        },
+        {
+          "value": "theme35",
+          "label": "35 · 🔗 SM/支配与臣服系列"
+        },
+        {
+          "value": "theme36",
+          "label": "36 · 💉 身体改造/特殊状态系列"
+        },
+        {
+          "value": "theme37",
+          "label": "37 · 🍯 食物/食用系列"
+        },
+        {
+          "value": "theme38",
+          "label": "38 · 📱 远程/影像系列"
+        },
+        {
+          "value": "theme39",
+          "label": "39 · 🎭 角色扮演/职业扮演系列"
+        }
+      ]
+    },
+    {
+      "key": "persona",
+      "step": "02",
+      "title": "人格卡片 · 100 张",
+      "hint": "14-人格卡片.md 的 100 张全表，一张一个人。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "persona01",
+          "label": "001 · 👩💼 OL（办公室女郎）"
+        },
+        {
+          "value": "persona02",
+          "label": "002 · 🏥 护士"
+        },
+        {
+          "value": "persona03",
+          "label": "003 · 📚 女教师"
+        },
+        {
+          "value": "persona04",
+          "label": "004 · 🎀 女仆"
+        },
+        {
+          "value": "persona05",
+          "label": "005 · 🍺 居酒屋/酒吧女招待"
+        },
+        {
+          "value": "persona06",
+          "label": "006 · 👩🏫 私塾老师/家教"
+        },
+        {
+          "value": "persona07",
+          "label": "007 · 🛒 便利店店员"
+        },
+        {
+          "value": "persona08",
+          "label": "008 · 💇 美容师/按摩师"
+        },
+        {
+          "value": "persona09",
+          "label": "009 · 👩🍳 料理研究家/主厨"
+        },
+        {
+          "value": "persona10",
+          "label": "010 · 🏃 健身教练"
+        },
+        {
+          "value": "persona11",
+          "label": "011 · 🎨 画家/摄影师"
+        },
+        {
+          "value": "persona12",
+          "label": "012 · 👩✈️ 空姐"
+        },
+        {
+          "value": "persona13",
+          "label": "013 · 🎤 偶像/地下偶像"
+        },
+        {
+          "value": "persona14",
+          "label": "014 · 🏥 牙医/女医生"
+        },
+        {
+          "value": "persona15",
+          "label": "015 · 🧹 清洁工/保洁阿姨"
+        },
+        {
+          "value": "persona16",
+          "label": "016 · 🏪 药剂师"
+        },
+        {
+          "value": "persona17",
+          "label": "017 · 🖥️ IT工程师/程序员"
+        },
+        {
+          "value": "persona18",
+          "label": "018 · 🎓 大学生/研究生"
+        },
+        {
+          "value": "persona19",
+          "label": "019 · 🌸 和服艺伎/舞妓"
+        },
+        {
+          "value": "persona20",
+          "label": "020 · 🚃 通勤OL/学生妹"
+        },
+        {
+          "value": "persona21",
+          "label": "021 · 🏊 游泳教练/救生员"
+        },
+        {
+          "value": "persona22",
+          "label": "022 · 🏇 马术/高尔夫教练"
+        },
+        {
+          "value": "persona23",
+          "label": "023 · 🧑⚖️ 女律师/法务"
+        },
+        {
+          "value": "persona24",
+          "label": "024 · 🏨 酒店前台/管家"
+        },
+        {
+          "value": "persona25",
+          "label": "025 · 🎰 风俗娘/泡泡浴女孩"
+        },
+        {
+          "value": "persona26",
+          "label": "026 · 🚔 女警/交通警察"
+        },
+        {
+          "value": "persona27",
+          "label": "027 · 🏯 温泉旅馆女将"
+        },
+        {
+          "value": "persona28",
+          "label": "028 · 🌙 女主播/直播主"
+        },
+        {
+          "value": "persona29",
+          "label": "029 · 🎙️ 声优/配音演员"
+        },
+        {
+          "value": "persona30",
+          "label": "030 · 💅 美甲师"
+        },
+        {
+          "value": "persona31",
+          "label": "031 · 🌿 茶道/花道老师"
+        },
+        {
+          "value": "persona32",
+          "label": "032 · 📰 女记者/新闻主播"
+        },
+        {
+          "value": "persona33",
+          "label": "033 · 🏫 保育员/幼儿园老师"
+        },
+        {
+          "value": "persona34",
+          "label": "034 · 🏥 助产士/产科护士"
+        },
+        {
+          "value": "persona35",
+          "label": "035 · 📚 图书馆管理员"
+        },
+        {
+          "value": "persona36",
+          "label": "036 · 🎰 写真偶像/グラビア"
+        },
+        {
+          "value": "persona37",
+          "label": "037 · 🚑 救急队员/EMT"
+        },
+        {
+          "value": "persona38",
+          "label": "038 · 🏢 秘书/社长秘书"
+        },
+        {
+          "value": "persona39",
+          "label": "039 · 🛍️ 高级品牌店员"
+        },
+        {
+          "value": "persona40",
+          "label": "040 · 🎭 舞台剧演员/剧团团员"
+        },
+        {
+          "value": "persona41",
+          "label": "041 · 🍶 酒厂/酿酒厂女工"
+        },
+        {
+          "value": "persona42",
+          "label": "042 · 📦 宅配便/快递女子"
+        },
+        {
+          "value": "persona43",
+          "label": "043 · 🏠 不动产/房产中介"
+        },
+        {
+          "value": "persona44",
+          "label": "044 · 💆 整体师/整骨师"
+        },
+        {
+          "value": "persona45",
+          "label": "045 · 🧖 风俗洗浴/スパ嬢"
+        },
+        {
+          "value": "persona46",
+          "label": "046 · 📞 风俗电话/テレクラ"
+        },
+        {
+          "value": "persona47",
+          "label": "047 · 🏟️ 赛车女郎/Showgirl"
+        },
+        {
+          "value": "persona48",
+          "label": "048 · 🧑‍🔧 女技师/机械维修"
+        },
+        {
+          "value": "persona49",
+          "label": "049 · 🌺 婚礼策划师"
+        },
+        {
+          "value": "persona50",
+          "label": "050 · 🧑‍🍳 甜点师/蛋糕师"
+        },
+        {
+          "value": "persona51",
+          "label": "051 · 🌸 护肤/美容顾问"
+        },
+        {
+          "value": "persona52",
+          "label": "052 · 🚢 渡轮/邮轮服务员"
+        },
+        {
+          "value": "persona53",
+          "label": "053 · 🎿 滑雪教练/度假村"
+        },
+        {
+          "value": "persona54",
+          "label": "054 · 🧕 巫女/修女"
+        },
+        {
+          "value": "persona55",
+          "label": "055 · 🧬 研究员/实验室"
+        },
+        {
+          "value": "persona56",
+          "label": "056 · 🎭 舞蹈老师/芭蕾"
+        },
+        {
+          "value": "persona57",
+          "label": "057 · 🍽️ 料亭女将"
+        },
+        {
+          "value": "persona58",
+          "label": "058 · 🎪 马戏团/夜店舞者"
+        },
+        {
+          "value": "persona59",
+          "label": "059 · 🍫 陪酒女/ホステス"
+        },
+        {
+          "value": "persona60",
+          "label": "060 · 🎬 AV现场副导/场记"
+        },
+        {
+          "value": "persona61",
+          "label": "061 · 💗 粉红电影女演员"
+        },
+        {
+          "value": "persona62",
+          "label": "062 · 👙 内衣/泳装模特"
+        },
+        {
+          "value": "persona63",
+          "label": "063 · 🍣 女体盛/人体盛"
+        },
+        {
+          "value": "persona64",
+          "label": "064 · 🔞 情趣用品店员"
+        },
+        {
+          "value": "persona65",
+          "label": "065 · 💐 花店店员"
+        },
+        {
+          "value": "persona66",
+          "label": "066 · 🐱 猫咖店员"
+        },
+        {
+          "value": "persona67",
+          "label": "067 · 🧸 抓娃娃机店/游戏厅店员"
+        },
+        {
+          "value": "persona68",
+          "label": "068 · 🍬 糖果屋/甜品店店员"
+        },
+        {
+          "value": "persona69",
+          "label": "069 · 📖 书店店员"
+        },
+        {
+          "value": "persona70",
+          "label": "070 · 🎢 游乐园工作人员"
+        },
+        {
+          "value": "persona71",
+          "label": "071 · 🏦 银行职员"
+        },
+        {
+          "value": "persona72",
+          "label": "072 · 🏛️ 公务员/市役所职员"
+        },
+        {
+          "value": "persona73",
+          "label": "073 · 🚄 新干线/车站员"
+        },
+        {
+          "value": "persona74",
+          "label": "074 · 🚕 出租车女司机"
+        },
+        {
+          "value": "persona75",
+          "label": "075 · 📋 看护师/养老院护工"
+        },
+        {
+          "value": "persona76",
+          "label": "076 · 🏗️ 测量师/工地监工"
+        },
+        {
+          "value": "persona77",
+          "label": "077 · 🎹 钢琴老师"
+        },
+        {
+          "value": "persona78",
+          "label": "078 · 🎻 小提琴/音乐演奏者"
+        },
+        {
+          "value": "persona79",
+          "label": "079 · 💐 和服着付师"
+        },
+        {
+          "value": "persona80",
+          "label": "080 · 🌙 调香师/香水师"
+        },
+        {
+          "value": "persona81",
+          "label": "081 · 🏺 陶艺老师"
+        },
+        {
+          "value": "persona82",
+          "label": "082 · 🎌 日本舞踊老师"
+        },
+        {
+          "value": "persona83",
+          "label": "083 · 🧁 蛋糕装饰/翻糖老师"
+        },
+        {
+          "value": "persona84",
+          "label": "084 · 🐶 宠物美容师"
+        },
+        {
+          "value": "persona85",
+          "label": "085 · 🎠 童话乐园/卡通角色扮演"
+        },
+        {
+          "value": "persona86",
+          "label": "086 · 🍵 咖啡店店员（古着风）"
+        },
+        {
+          "value": "persona87",
+          "label": "087 · 🎤 卡拉OK陪唱/公主"
+        },
+        {
+          "value": "persona88",
+          "label": "088 · 🧵 和服裁缝/着物修理"
+        },
+        {
+          "value": "persona89",
+          "label": "089 · 🪭 舞妓/半玉"
+        },
+        {
+          "value": "persona90",
+          "label": "090 · 🎧 DJ/夜店VJ"
+        },
+        {
+          "value": "persona91",
+          "label": "091 · 🧗 登山/户外向导"
+        },
+        {
+          "value": "persona92",
+          "label": "092 · 🐎 赛马/骑师俱乐部"
+        },
+        {
+          "value": "persona93",
+          "label": "093 · 🎬 摄影棚化妆师"
+        },
+        {
+          "value": "persona94",
+          "label": "094 · 🏖️ 海边民宿老板娘"
+        },
+        {
+          "value": "persona95",
+          "label": "095 · 🧬 牙科卫生士"
+        },
+        {
+          "value": "persona96",
+          "label": "096 · 🎠 占卜师/塔罗师"
+        },
+        {
+          "value": "persona97",
+          "label": "097 · 🏄 冲浪教练"
+        },
+        {
+          "value": "persona98",
+          "label": "098 · 🎨 画廊/美术馆策展人"
+        },
+        {
+          "value": "persona99",
+          "label": "099 · 🥋 柔道/空手道道场"
+        },
+        {
+          "value": "persona100",
+          "label": "100 · 🏠 家政妇/住家保姆"
+        }
+      ]
+    },
+    {
+      "key": "wardrobe",
+      "step": "02",
+      "title": "服装专项 · 81 类",
+      "hint": "04-服装专项.md 一层全列。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "wardrobe01",
+          "label": "01 · 🇨🇳 中国风"
+        },
+        {
+          "value": "wardrobe02",
+          "label": "02 · 🇯🇵 日本风"
+        },
+        {
+          "value": "wardrobe03",
+          "label": "03 · 🇰🇷 韩国风"
+        },
+        {
+          "value": "wardrobe04",
+          "label": "04 · 🌴 台湾与原住民"
+        },
+        {
+          "value": "wardrobe05",
+          "label": "05 · 🏮 东亚少数民族"
+        },
+        {
+          "value": "wardrobe06",
+          "label": "06 · ⚡ 超色情文胸/胸罩"
+        },
+        {
+          "value": "wardrobe07",
+          "label": "07 · 💋 超色情内裤/底裤"
+        },
+        {
+          "value": "wardrobe08",
+          "label": "08 · 🌫 超薄透视内衣（半遮半露）"
+        },
+        {
+          "value": "wardrobe09",
+          "label": "09 · 🩷 超可爱少女内衣"
+        },
+        {
+          "value": "wardrobe10",
+          "label": "10 · 🖤 重口味/恋物内衣"
+        },
+        {
+          "value": "wardrobe11",
+          "label": "11 · 📦 套装组合"
+        },
+        {
+          "value": "wardrobe12",
+          "label": "12 · 🎀 连体内衣"
+        },
+        {
+          "value": "wardrobe13",
+          "label": "13 · 🧸 塑身衣"
+        },
+        {
+          "value": "wardrobe14",
+          "label": "14 · 👙 超色情角色扮演（通用）"
+        },
+        {
+          "value": "wardrobe15",
+          "label": "15 · 🩷 超可爱角色扮演（通用）"
+        },
+        {
+          "value": "wardrobe16",
+          "label": "16 · ❤️ 护士（超色情）"
+        },
+        {
+          "value": "wardrobe17",
+          "label": "17 · 🌸 护士（超可爱）"
+        },
+        {
+          "value": "wardrobe18",
+          "label": "18 · ♨️ 女仆（超色情）"
+        },
+        {
+          "value": "wardrobe19",
+          "label": "19 · 🧁 女仆（超可爱）"
+        },
+        {
+          "value": "wardrobe20",
+          "label": "20 · 🍑 空姐（超色情）"
+        },
+        {
+          "value": "wardrobe21",
+          "label": "21 · 🌷 空姐（超可爱）"
+        },
+        {
+          "value": "wardrobe22",
+          "label": "22 · 💦 女警（超色情）"
+        },
+        {
+          "value": "wardrobe23",
+          "label": "23 · 🦋 女警（超可爱）"
+        },
+        {
+          "value": "wardrobe24",
+          "label": "24 · ⚡ 教师（超色情）"
+        },
+        {
+          "value": "wardrobe25",
+          "label": "25 · 💝 教师（超可爱）"
+        },
+        {
+          "value": "wardrobe26",
+          "label": "26 · ⚡ 啦啦队（超色情）"
+        },
+        {
+          "value": "wardrobe27",
+          "label": "27 · 🍰 啦啦队（超可爱）"
+        },
+        {
+          "value": "wardrobe28",
+          "label": "28 · 💋 和服角色扮演（超色情）"
+        },
+        {
+          "value": "wardrobe29",
+          "label": "29 · 🩷 和服角色扮演（超可爱）"
+        },
+        {
+          "value": "wardrobe30",
+          "label": "30 · ❤️ 超色情情趣睡衣"
+        },
+        {
+          "value": "wardrobe31",
+          "label": "31 · 🩷 超可爱少女睡衣"
+        },
+        {
+          "value": "wardrobe32",
+          "label": "32 · ✨ 绸缎丝绒"
+        },
+        {
+          "value": "wardrobe33",
+          "label": "33 · 🌸 镂空透视睡衣"
+        },
+        {
+          "value": "wardrobe34",
+          "label": "34 · 🧸 睡袍浴袍"
+        },
+        {
+          "value": "wardrobe35",
+          "label": "35 · ♨️ 超色情比基尼"
+        },
+        {
+          "value": "wardrobe36",
+          "label": "36 · 🩷 超可爱比基尼"
+        },
+        {
+          "value": "wardrobe37",
+          "label": "37 · 🍑 超色情连体泳衣"
+        },
+        {
+          "value": "wardrobe38",
+          "label": "38 · 🩷 超可爱连体泳衣"
+        },
+        {
+          "value": "wardrobe39",
+          "label": "39 · 💦 超色情内衣外穿"
+        },
+        {
+          "value": "wardrobe40",
+          "label": "40 · 💦 湿身泳装专项"
+        },
+        {
+          "value": "wardrobe41",
+          "label": "41 · ⚡ 超色情校服系列"
+        },
+        {
+          "value": "wardrobe42",
+          "label": "42 · 🩷 超可爱校服系列"
+        },
+        {
+          "value": "wardrobe43",
+          "label": "43 · 🧺 日式JK专项"
+        },
+        {
+          "value": "wardrobe44",
+          "label": "44 · ⚡ 水手服变体（色情版）"
+        },
+        {
+          "value": "wardrobe45",
+          "label": "45 · 🩷 水手服变体（可爱版）"
+        },
+        {
+          "value": "wardrobe46",
+          "label": "46 · 🎒 大学学院风"
+        },
+        {
+          "value": "wardrobe47",
+          "label": "47 · 😇 清纯变坏系"
+        },
+        {
+          "value": "wardrobe48",
+          "label": "48 · ⚡ 超色情婚礼服装"
+        },
+        {
+          "value": "wardrobe49",
+          "label": "49 · 💒 白纱婚纱"
+        },
+        {
+          "value": "wardrobe50",
+          "label": "50 · 💮 超可爱婚礼服装"
+        },
+        {
+          "value": "wardrobe51",
+          "label": "51 · 💋 韩式婚礼服"
+        },
+        {
+          "value": "wardrobe52",
+          "label": "52 · 🌸 婚礼后的婚纱"
+        },
+        {
+          "value": "wardrobe53",
+          "label": "53 · 💋 超色情舞台服装"
+        },
+        {
+          "value": "wardrobe54",
+          "label": "54 · 🩷 超可爱舞台服装"
+        },
+        {
+          "value": "wardrobe55",
+          "label": "55 · 🎤 演唱会偶像"
+        },
+        {
+          "value": "wardrobe56",
+          "label": "56 · ⚡ 夜店钢管舞（色情版）"
+        },
+        {
+          "value": "wardrobe57",
+          "label": "57 · 🩷 夜店钢管舞（可爱版）"
+        },
+        {
+          "value": "wardrobe58",
+          "label": "58 · 💃 舞台表演变体"
+        },
+        {
+          "value": "wardrobe59",
+          "label": "59 · 📏 长度分类"
+        },
+        {
+          "value": "wardrobe60",
+          "label": "60 · ✨ 材质质感"
+        },
+        {
+          "value": "wardrobe61",
+          "label": "61 · 🔄 状态变化"
+        },
+        {
+          "value": "wardrobe62",
+          "label": "62 · 💎 特殊效果"
+        },
+        {
+          "value": "wardrobe63",
+          "label": "63 · 🔓 解开滑落（按部位细分）"
+        },
+        {
+          "value": "wardrobe64",
+          "label": "64 · 🙌 掀起（按速度/状态）"
+        },
+        {
+          "value": "wardrobe65",
+          "label": "65 · 👙 半褪挂在身上（中间态）"
+        },
+        {
+          "value": "wardrobe66",
+          "label": "66 · ✂️ 撕扯破损（按材质和力度）"
+        },
+        {
+          "value": "wardrobe67",
+          "label": "67 · ⏱️ 脱衣过程（按速度叙事）"
+        },
+        {
+          "value": "wardrobe68",
+          "label": "68 · 😰 被强迫状态（脱衣叙事）"
+        },
+        {
+          "value": "wardrobe69",
+          "label": "69 · 🌧️ 湿透雨淋（按雨量/状态）"
+        },
+        {
+          "value": "wardrobe70",
+          "label": "70 · 🛁 沐浴后湿身（按场景）"
+        },
+        {
+          "value": "wardrobe71",
+          "label": "71 · ❄️ 雪/低温场景"
+        },
+        {
+          "value": "wardrobe72",
+          "label": "72 · 🕯️ 蜡烛/灯光场景（融化/染色）"
+        },
+        {
+          "value": "wardrobe73",
+          "label": "73 · 🛏️ 睡眠场景（刚醒/睡眼惺忪）"
+        },
+        {
+          "value": "wardrobe74",
+          "label": "74 · 🛋️ 事后/休息场景"
+        },
+        {
+          "value": "wardrobe75",
+          "label": "75 · 💆 按摩/精油场景"
+        },
+        {
+          "value": "wardrobe76",
+          "label": "76 · ⏰ 时间线索（衣服的「前一刻」状态）"
+        },
+        {
+          "value": "wardrobe77",
+          "label": "77 · ⚡ 撕扯强迫感（详细力度描写）"
+        },
+        {
+          "value": "wardrobe78",
+          "label": "78 · 🌡️ 高温/闷热场景"
+        },
+        {
+          "value": "wardrobe79",
+          "label": "79 · 🌊 水下/泳池场景"
+        },
+        {
+          "value": "wardrobe80",
+          "label": "80 · 联动规则"
+        },
+        {
+          "value": "wardrobe81",
+          "label": "81 · 10 种常见服装联动表"
+        }
+      ]
+    },
+    {
+      "key": "tier",
+      "step": "03",
+      "title": "视觉档位",
+      "hint": "三套档位互斥、互不混用；限制级先用「真人电影档」。",
+      "kind": "tiercards",
+      "default": "live",
+      "options": [
+        {
+          "value": "cg3d",
+          "label": "默认 3DCG 档",
+          "sub": "FFVII REMAKE 严格 CG 档",
+          "desc": "FF7RE 角色造型与材质 · 同一 CG 面部的表情与口型 · MJ 式美术光影。"
+        },
+        {
+          "value": "toon",
+          "label": "游戏内三渲二实机建模档",
+          "sub": "触发词：三渲二 / 3渲2 / 二次元3D建模",
+          "desc": "《鸣潮》《绝区零》《崩坏：星穹铁道》式实机模型：SDF 二分面部光影 · 几何发束 · 卡通着色。"
+        },
+        {
+          "value": "live",
+          "label": "真人电影档",
+          "sub": "触发词：真人 / 实拍 / 真人电影质感",
+          "desc": "ARRI Alexa 65 / 35mm 胶片质感 · 无深法令纹 · 无油腻反光 · 重度去饱和 · FACS 内敛微表情。",
+          "badge": "默认"
+        }
+      ]
+    },
+    {
+      "key": "shot",
+      "step": "03",
+      "title": "景别 · 构图 · 设备 · 视角 · 27 类",
+      "hint": "02-景别构图.md 一层全列。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "shot01",
+          "label": "01 · 标准景别"
+        },
+        {
+          "value": "shot02",
+          "label": "02 · 情色专用景别"
+        },
+        {
+          "value": "shot03",
+          "label": "03 · 基础视角"
+        },
+        {
+          "value": "shot04",
+          "label": "04 · POV 主观视角"
+        },
+        {
+          "value": "shot05",
+          "label": "05 · 偷窥视角"
+        },
+        {
+          "value": "shot06",
+          "label": "06 · 情色特殊视角"
+        },
+        {
+          "value": "shot07",
+          "label": "07 · 手机 / 便携"
+        },
+        {
+          "value": "shot08",
+          "label": "08 · 专业相机"
+        },
+        {
+          "value": "shot09",
+          "label": "09 · 监控 / 特殊"
+        },
+        {
+          "value": "shot10",
+          "label": "10 · 电影级"
+        },
+        {
+          "value": "shot11",
+          "label": "11 · ① 基础构图法则"
+        },
+        {
+          "value": "shot12",
+          "label": "12 · ② 画面切割与边缘处理"
+        },
+        {
+          "value": "shot13",
+          "label": "13 · ③ 引导线与视线"
+        },
+        {
+          "value": "shot14",
+          "label": "14 · ④ 前景/背景关系"
+        },
+        {
+          "value": "shot15",
+          "label": "15 · ⑤ 情色专用构图"
+        },
+        {
+          "value": "shot16",
+          "label": "16 · ⑥ 动态与运动暗示"
+        },
+        {
+          "value": "shot17",
+          "label": "17 · ⑦ 光影构图"
+        },
+        {
+          "value": "shot18",
+          "label": "18 · ⑧ 情绪张力构图"
+        },
+        {
+          "value": "shot19",
+          "label": "19 · ⑨ 焦点控制"
+        },
+        {
+          "value": "shot20",
+          "label": "20 · 手机画质"
+        },
+        {
+          "value": "shot21",
+          "label": "21 · 单反/专业画质"
+        },
+        {
+          "value": "shot22",
+          "label": "22 · 胶片画质"
+        },
+        {
+          "value": "shot23",
+          "label": "23 · 拍立得画质"
+        },
+        {
+          "value": "shot24",
+          "label": "24 · 网络摄像头画质"
+        },
+        {
+          "value": "shot25",
+          "label": "25 · CCTV/监控画质"
+        },
+        {
+          "value": "shot26",
+          "label": "26 · 针孔/偷拍画质"
+        },
+        {
+          "value": "shot27",
+          "label": "27 · 电影机画质"
+        }
+      ]
+    },
+    {
+      "key": "light",
+      "step": "03",
+      "title": "光影氛围 · 8 类",
+      "hint": "05-光影氛围.md 一层全列。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "light01",
+          "label": "01 · 💡 专业布光技法库（12种经典布光）"
+        },
+        {
+          "value": "light02",
+          "label": "02 · 🎬 电影感布光"
+        },
+        {
+          "value": "light03",
+          "label": "03 · ✨ 特殊光影效果"
+        },
+        {
+          "value": "light04",
+          "label": "04 · 💦 情色专用光影（核心）"
+        },
+        {
+          "value": "light05",
+          "label": "05 · 🌡️ 色温×情绪速查表"
+        },
+        {
+          "value": "light06",
+          "label": "06 · 🏠 场景×光影匹配速查表"
+        },
+        {
+          "value": "light07",
+          "label": "07 · 🎲 光影组合生成公式"
+        },
+        {
+          "value": "light08",
+          "label": "08 · 📐 光影选择原则"
+        }
+      ]
+    },
+    {
+      "key": "pose",
+      "step": "03",
+      "title": "姿势动作 · 46 类",
+      "hint": "06-姿势动作.md 一层全列。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "pose01",
+          "label": "01 · 🔒 臣服姿态（核心信号，必选 1-2 个）"
+        },
+        {
+          "value": "pose02",
+          "label": "02 · 👁️ 眼神方向（叠加到任何跪姿上）"
+        },
+        {
+          "value": "pose03",
+          "label": "03 · 🦵 腿部分开度（叠加，改变裸露程度）"
+        },
+        {
+          "value": "pose04",
+          "label": "04 · 🔥 口交前奏（跪姿 + 口部准备）"
+        },
+        {
+          "value": "pose05",
+          "label": "05 · ⛓️ 束缚跪姿"
+        },
+        {
+          "value": "pose06",
+          "label": "06 · 🎬 经典跪姿场景组合"
+        },
+        {
+          "value": "pose07",
+          "label": "07 · 🐾 四肢着地（跪姿延伸）"
+        },
+        {
+          "value": "pose08",
+          "label": "08 · 基本坐姿"
+        },
+        {
+          "value": "pose09",
+          "label": "09 · 腿部分开"
+        },
+        {
+          "value": "pose10",
+          "label": "10 · 特殊坐姿"
+        },
+        {
+          "value": "pose11",
+          "label": "11 · 坐姿上半身"
+        },
+        {
+          "value": "pose12",
+          "label": "12 · 基本站姿"
+        },
+        {
+          "value": "pose13",
+          "label": "13 · 身体动态"
+        },
+        {
+          "value": "pose14",
+          "label": "14 · 场景站姿"
+        },
+        {
+          "value": "pose15",
+          "label": "15 · 性爱站姿"
+        },
+        {
+          "value": "pose16",
+          "label": "16 · 基本躺姿"
+        },
+        {
+          "value": "pose17",
+          "label": "17 · 腿部变化"
+        },
+        {
+          "value": "pose18",
+          "label": "18 · 身体动态"
+        },
+        {
+          "value": "pose19",
+          "label": "19 · 基本行走"
+        },
+        {
+          "value": "pose20",
+          "label": "20 · 方向关系"
+        },
+        {
+          "value": "pose21",
+          "label": "21 · 回眸行走（经典 JAV 镜头）"
+        },
+        {
+          "value": "pose22",
+          "label": "22 · 环境行走"
+        },
+        {
+          "value": "pose23",
+          "label": "23 · 情色化行走"
+        },
+        {
+          "value": "pose24",
+          "label": "24 · 基本奔跑"
+        },
+        {
+          "value": "pose25",
+          "label": "25 · 方向关系"
+        },
+        {
+          "value": "pose26",
+          "label": "26 · 追逐/逃跑"
+        },
+        {
+          "value": "pose27",
+          "label": "27 · 奔跑中的身体状态"
+        },
+        {
+          "value": "pose28",
+          "label": "28 · 场景化奔跑"
+        },
+        {
+          "value": "pose29",
+          "label": "29 · 跳跃"
+        },
+        {
+          "value": "pose30",
+          "label": "30 · 攀爬"
+        },
+        {
+          "value": "pose31",
+          "label": "31 · 跨越"
+        },
+        {
+          "value": "pose32",
+          "label": "32 · 基本舞蹈"
+        },
+        {
+          "value": "pose33",
+          "label": "33 · 旋转中的身体"
+        },
+        {
+          "value": "pose34",
+          "label": "34 · 舞蹈场景"
+        },
+        {
+          "value": "pose35",
+          "label": "35 · 进出动作"
+        },
+        {
+          "value": "pose36",
+          "label": "36 · 弯腰·伸展"
+        },
+        {
+          "value": "pose37",
+          "label": "37 · 日常行为"
+        },
+        {
+          "value": "pose38",
+          "label": "38 · 角色定义（必选）"
+        },
+        {
+          "value": "pose39",
+          "label": "39 · 双穴同入（DP）"
+        },
+        {
+          "value": "pose40",
+          "label": "40 · 口穴+下穴同时"
+        },
+        {
+          "value": "pose41",
+          "label": "41 · 三人姿势组合（位置关系明确）"
+        },
+        {
+          "value": "pose42",
+          "label": "42 · 三人手部协作"
+        },
+        {
+          "value": "pose43",
+          "label": "43 · 三人动态力学"
+        },
+        {
+          "value": "pose44",
+          "label": "44 · 三人面部/情绪"
+        },
+        {
+          "value": "pose45",
+          "label": "45 · 三人等待/轮替"
+        },
+        {
+          "value": "pose46",
+          "label": "46 · 三人场景组合"
+        }
+      ]
+    },
+    {
+      "key": "expression",
+      "step": "03",
+      "title": "表情眼神 · 37 类",
+      "hint": "07-表情眼神.md 一层全列。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "expression01",
+          "label": "01 · 😳 害羞/羞涩"
+        },
+        {
+          "value": "expression02",
+          "label": "02 · 😏 魅惑/诱惑"
+        },
+        {
+          "value": "expression03",
+          "label": "03 · 😵 愉悦/高潮"
+        },
+        {
+          "value": "expression04",
+          "label": "04 · 🙇 服从/顺从"
+        },
+        {
+          "value": "expression05",
+          "label": "05 · 😜 俏皮/调皮"
+        },
+        {
+          "value": "expression06",
+          "label": "06 · 😖 痛苦/折磨SM·凌辱专用）"
+        },
+        {
+          "value": "expression07",
+          "label": "07 · 😱 惊恐/被抓偷拍·暴露专用）"
+        },
+        {
+          "value": "expression08",
+          "label": "08 · 😴 恍惚/失神"
+        },
+        {
+          "value": "expression09",
+          "label": "09 · 😰 隐忍/克制"
+        },
+        {
+          "value": "expression10",
+          "label": "10 · 🥱 冷淡/无聊风俗·被动专用）"
+        },
+        {
+          "value": "expression11",
+          "label": "11 · 🔀 反差/矛盾复合情绪）"
+        },
+        {
+          "value": "expression12",
+          "label": "12 · 🎯 规则一：方向匹配（铁律，违反=翻车）"
+        },
+        {
+          "value": "expression13",
+          "label": "13 · 🎭 八大眼神分类（按视觉张力排序）"
+        },
+        {
+          "value": "expression14",
+          "label": "14 · ⚠️ 翻车词黑名单（禁用）"
+        },
+        {
+          "value": "expression15",
+          "label": "15 · ✨ 组合公式（眼神 × 嘴部 × 镜头角度）"
+        },
+        {
+          "value": "expression16",
+          "label": "16 · 闭合状态"
+        },
+        {
+          "value": "expression17",
+          "label": "17 · 张开状态"
+        },
+        {
+          "value": "expression18",
+          "label": "18 · 咬唇/含唇"
+        },
+        {
+          "value": "expression19",
+          "label": "19 · 舌头状态"
+        },
+        {
+          "value": "expression20",
+          "label": "20 · 唾液/湿润"
+        },
+        {
+          "value": "expression21",
+          "label": "21 · 表情组合（嘴+眼+眉）"
+        },
+        {
+          "value": "expression22",
+          "label": "22 · 😳 害羞/清纯型"
+        },
+        {
+          "value": "expression23",
+          "label": "23 · 😏 魅惑/诱惑型"
+        },
+        {
+          "value": "expression24",
+          "label": "24 · 🙇 服从/顺从型"
+        },
+        {
+          "value": "expression25",
+          "label": "25 · 😈 放荡/淫荡型"
+        },
+        {
+          "value": "expression26",
+          "label": "26 · 🥺 反差型（清纯脸 × 淫荡身）"
+        },
+        {
+          "value": "expression27",
+          "label": "27 · 💪 自信/支配型（双人场景用）"
+        },
+        {
+          "value": "expression28",
+          "label": "28 · 第一阶段：挑逗/前戏（Anticipation）"
+        },
+        {
+          "value": "expression29",
+          "label": "29 · 第二阶段：爱抚/探索（Foreplay）"
+        },
+        {
+          "value": "expression30",
+          "label": "30 · 第三阶段：进入/抽插（Penetration）"
+        },
+        {
+          "value": "expression31",
+          "label": "31 · 第四阶段：高潮/崩溃（Climax）"
+        },
+        {
+          "value": "expression32",
+          "label": "32 · 第五阶段：射精/释放（Ejaculation）"
+        },
+        {
+          "value": "expression33",
+          "label": "33 · 第六阶段：事后/余韵（Afterglow）"
+        },
+        {
+          "value": "expression34",
+          "label": "34 · 🎯 使用方法"
+        },
+        {
+          "value": "expression35",
+          "label": "35 · 公式一：表层 × 底层"
+        },
+        {
+          "value": "expression36",
+          "label": "36 · 公式二：渐变情绪"
+        },
+        {
+          "value": "expression37",
+          "label": "37 · 公式三：矛盾肢体"
+        }
+      ]
+    },
+    {
+      "key": "style",
+      "step": "03",
+      "title": "风格胶片 · 24 类",
+      "hint": "08-风格胶片.md 一层全列。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "style01",
+          "label": "01 · 摄影风格"
+        },
+        {
+          "value": "style02",
+          "label": "02 · 情色风格"
+        },
+        {
+          "value": "style03",
+          "label": "03 · 🟡 暖调人像系 — 皮肤金黄、氛围亲密"
+        },
+        {
+          "value": "style04",
+          "label": "04 · 🔴 高饱和鲜艳系 — 色彩浓烈、视觉冲击"
+        },
+        {
+          "value": "style05",
+          "label": "05 · 🟤 低饱和纪实系 — 冷淡、记录感、疏离"
+        },
+        {
+          "value": "style06",
+          "label": "06 · ⚫ 黑白/单色系 — 质感、艺术、压抑"
+        },
+        {
+          "value": "style07",
+          "label": "07 · 🔵 冷调/特殊系 — 冷淡、科技、病态"
+        },
+        {
+          "value": "style08",
+          "label": "08 · 暖柔电影感"
+        },
+        {
+          "value": "style09",
+          "label": "09 · 现代锐利"
+        },
+        {
+          "value": "style10",
+          "label": "10 · 经典好莱坞"
+        },
+        {
+          "value": "style11",
+          "label": "11 · 梦幻奢华"
+        },
+        {
+          "value": "style12",
+          "label": "12 · 通用人像"
+        },
+        {
+          "value": "style13",
+          "label": "13 · 复古电影感"
+        },
+        {
+          "value": "style14",
+          "label": "14 · 极致电影感"
+        },
+        {
+          "value": "style15",
+          "label": "15 · 晴天"
+        },
+        {
+          "value": "style16",
+          "label": "16 · 雨天"
+        },
+        {
+          "value": "style17",
+          "label": "17 · 阴天/雾"
+        },
+        {
+          "value": "style18",
+          "label": "18 · 雪天"
+        },
+        {
+          "value": "style19",
+          "label": "19 · 夜晚"
+        },
+        {
+          "value": "style20",
+          "label": "20 · 黄昏/黎明"
+        },
+        {
+          "value": "style21",
+          "label": "21 · 特殊氛围"
+        },
+        {
+          "value": "style22",
+          "label": "22 · 装配流水线"
+        },
+        {
+          "value": "style23",
+          "label": "23 · 联动逻辑"
+        },
+        {
+          "value": "style24",
+          "label": "24 · 组合示例"
+        }
+      ]
+    },
+    {
+      "key": "nude",
+      "step": "04",
+      "title": "裸露 · 液体 · 52 类",
+      "hint": "03-裸露液体.md 一层全列。选覆盖到的部位状态，不选 = 按强度档的基础裸露。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "nude01",
+          "label": "01 · Level 1 — 包裹感（全遮/暗示）"
+        },
+        {
+          "value": "nude02",
+          "label": "02 · Level 2 — 差分裸露（1-2处泄露）"
+        },
+        {
+          "value": "nude03",
+          "label": "03 · Level 3 — 半裸诱惑（关键部位半遮）"
+        },
+        {
+          "value": "nude04",
+          "label": "04 · Level 4 — 极简遮挡（只剩碎片衣物）"
+        },
+        {
+          "value": "nude05",
+          "label": "05 · Level 5 — 完全裸露（一览无余）"
+        },
+        {
+          "value": "nude06",
+          "label": "06 · Level 6 — 展示性裸露（主动打开/暴露）"
+        },
+        {
+          "value": "nude07",
+          "label": "07 · 解开型（主动/缓慢诱惑）"
+        },
+        {
+          "value": "nude08",
+          "label": "08 · 滑落型（被动/失控/意外）"
+        },
+        {
+          "value": "nude09",
+          "label": "09 · 掀起型（主动撩拨/快速暴露）"
+        },
+        {
+          "value": "nude10",
+          "label": "10 · 撕毁型（粗暴/支配/SM）"
+        },
+        {
+          "value": "nude11",
+          "label": "11 · 风吹型（自然暴露/意外春光）"
+        },
+        {
+          "value": "nude12",
+          "label": "12 · 打湿型（水/雨/液体浸透）"
+        },
+        {
+          "value": "nude13",
+          "label": "13 · 汗湿型（运动/性爱/高温）"
+        },
+        {
+          "value": "nude14",
+          "label": "14 · 凌乱型（事后/仓促/生活感）"
+        },
+        {
+          "value": "nude15",
+          "label": "15 · 破旧型（时间/磨损/痕迹）"
+        },
+        {
+          "value": "nude16",
+          "label": "16 · 遮挡失败型（意外暴露/想遮遮不住）"
+        },
+        {
+          "value": "nude17",
+          "label": "17 · 上半身"
+        },
+        {
+          "value": "nude18",
+          "label": "18 · 下半身"
+        },
+        {
+          "value": "nude19",
+          "label": "19 · 敏感区"
+        },
+        {
+          "value": "nude20",
+          "label": "20 · 日常/保守场景（Level 1-2）"
+        },
+        {
+          "value": "nude21",
+          "label": "21 · 暧昧/挑逗场景（Level 2-3）"
+        },
+        {
+          "value": "nude22",
+          "label": "22 · 色情/性爱场景（Level 4-6）"
+        },
+        {
+          "value": "nude23",
+          "label": "23 · 特殊场景"
+        },
+        {
+          "value": "nude24",
+          "label": "24 · 跪姿 × 裸露"
+        },
+        {
+          "value": "nude25",
+          "label": "25 · 坐姿 × 裸露"
+        },
+        {
+          "value": "nude26",
+          "label": "26 · 站姿 × 裸露"
+        },
+        {
+          "value": "nude27",
+          "label": "27 · 躺姿 × 裸露"
+        },
+        {
+          "value": "nude28",
+          "label": "28 · 动态 × 裸露"
+        },
+        {
+          "value": "nude29",
+          "label": "29 · 整体形态（必选 1-2 个）"
+        },
+        {
+          "value": "nude30",
+          "label": "30 · 外阴唇专项（选 1-2 个）"
+        },
+        {
+          "value": "nude31",
+          "label": "31 · 内阴唇专项（关键！选 2-3 个）"
+        },
+        {
+          "value": "nude32",
+          "label": "32 · 阴蒂专项（选 1-2 个）"
+        },
+        {
+          "value": "nude33",
+          "label": "33 · 阴道口专项（选 1-2 个）"
+        },
+        {
+          "value": "nude34",
+          "label": "34 · 会阴/肛门（按需）"
+        },
+        {
+          "value": "nude35",
+          "label": "35 · 湿润状态（必选 1 个）"
+        },
+        {
+          "value": "nude36",
+          "label": "36 · 张开状态（按需）"
+        },
+        {
+          "value": "nude37",
+          "label": "37 · 常见问题"
+        },
+        {
+          "value": "nude38",
+          "label": "38 · 正确写法（四重强化）"
+        },
+        {
+          "value": "nude39",
+          "label": "39 · 整体形态（必选 1-2 个）"
+        },
+        {
+          "value": "nude40",
+          "label": "40 · 龟头专项（关键！必选 2-3 个）"
+        },
+        {
+          "value": "nude41",
+          "label": "41 · 阴茎干专项（选 1-2 个）"
+        },
+        {
+          "value": "nude42",
+          "label": "42 · 包皮专项（按需）"
+        },
+        {
+          "value": "nude43",
+          "label": "43 · 睾丸/阴囊（按需）"
+        },
+        {
+          "value": "nude44",
+          "label": "44 · 常见问题"
+        },
+        {
+          "value": "nude45",
+          "label": "45 · 正确写法（三重强化）"
+        },
+        {
+          "value": "nude46",
+          "label": "46 · ⑧.1 精液（Cum）"
+        },
+        {
+          "value": "nude47",
+          "label": "47 · ⑧.2 乳液/母乳（Breast Milk）"
+        },
+        {
+          "value": "nude48",
+          "label": "48 · ⑧.3 淫水/爱液（Pussy Juice/Vaginal Fluid）"
+        },
+        {
+          "value": "nude49",
+          "label": "49 · ⑧.4 尿液（Urine/Piss）"
+        },
+        {
+          "value": "nude50",
+          "label": "50 · ⑧.5 汗液（Sweat）"
+        },
+        {
+          "value": "nude51",
+          "label": "51 · ⑧.6 唾液（Saliva）"
+        },
+        {
+          "value": "nude52",
+          "label": "52 · ⑧.7 泡沫/泡泡（Foam/Bubbles）"
+        }
+      ]
+    },
+    {
+      "key": "makeup",
+      "step": "04",
+      "title": "妆容专项 · 34 类",
+      "hint": "09-妆容专项.md 一层全列。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "makeup01",
+          "label": "01 · 💧 粉底质感"
+        },
+        {
+          "value": "makeup02",
+          "label": "02 · 遮瑕与瑕疵"
+        },
+        {
+          "value": "makeup03",
+          "label": "03 · ✨ 高光"
+        },
+        {
+          "value": "makeup04",
+          "label": "04 · 🎨 修容"
+        },
+        {
+          "value": "makeup05",
+          "label": "05 · 定妆"
+        },
+        {
+          "value": "makeup06",
+          "label": "06 · 底妆强度梯度"
+        },
+        {
+          "value": "makeup07",
+          "label": "07 · 眼影色系"
+        },
+        {
+          "value": "makeup08",
+          "label": "08 · 眼线"
+        },
+        {
+          "value": "makeup09",
+          "label": "09 · 睫毛"
+        },
+        {
+          "value": "makeup10",
+          "label": "10 · 卧蚕/眼下（传递楚楚可怜感）"
+        },
+        {
+          "value": "makeup11",
+          "label": "11 · 唇色"
+        },
+        {
+          "value": "makeup12",
+          "label": "12 · 唇妆状态（情色核心！）"
+        },
+        {
+          "value": "makeup13",
+          "label": "13 · 唇形"
+        },
+        {
+          "value": "makeup14",
+          "label": "14 · 腮红色系"
+        },
+        {
+          "value": "makeup15",
+          "label": "15 · 渲染方式（必选 1 个）"
+        },
+        {
+          "value": "makeup16",
+          "label": "16 · 腮红位置"
+        },
+        {
+          "value": "makeup17",
+          "label": "17 · 腮红强度梯度"
+        },
+        {
+          "value": "makeup18",
+          "label": "18 · 指甲形状"
+        },
+        {
+          "value": "makeup19",
+          "label": "19 · 指甲色系"
+        },
+        {
+          "value": "makeup20",
+          "label": "20 · 手部状态（配合整体情绪）"
+        },
+        {
+          "value": "makeup21",
+          "label": "21 · 指甲×妆容×场景搭配速查"
+        },
+        {
+          "value": "makeup22",
+          "label": "22 · 子风格速查"
+        },
+        {
+          "value": "makeup23",
+          "label": "23 · 子风格速查"
+        },
+        {
+          "value": "makeup24",
+          "label": "24 · 糊妆程度梯度"
+        },
+        {
+          "value": "makeup25",
+          "label": "25 · 被支配感细节"
+        },
+        {
+          "value": "makeup26",
+          "label": "26 · 子风格速查"
+        },
+        {
+          "value": "makeup27",
+          "label": "27 · 场景妆容速查"
+        },
+        {
+          "value": "makeup28",
+          "label": "28 · 色情场景通用细节"
+        },
+        {
+          "value": "makeup29",
+          "label": "29 · 高潮阶段梯度"
+        },
+        {
+          "value": "makeup30",
+          "label": "30 · 高潮眼神"
+        },
+        {
+          "value": "makeup31",
+          "label": "31 · 高潮嘴巴"
+        },
+        {
+          "value": "makeup32",
+          "label": "32 · 高潮脸部状态"
+        },
+        {
+          "value": "makeup33",
+          "label": "33 · 高潮头发"
+        },
+        {
+          "value": "makeup34",
+          "label": "34 · 高潮肢体配合"
+        }
+      ]
+    },
+    {
+      "key": "hair",
+      "step": "04",
+      "title": "发型饰品 · 20 类",
+      "hint": "10-发型饰品.md 一层全列。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "hair01",
+          "label": "01 · 🎀 扎发类"
+        },
+        {
+          "value": "hair02",
+          "label": "02 · 🌸 散发类"
+        },
+        {
+          "value": "hair03",
+          "label": "03 · 🍆 特殊/情趣类"
+        },
+        {
+          "value": "hair04",
+          "label": "04 · 🎀 日常甜美"
+        },
+        {
+          "value": "hair05",
+          "label": "05 · 🌸 和风日系"
+        },
+        {
+          "value": "hair06",
+          "label": "06 · 🎓 学院/制服"
+        },
+        {
+          "value": "hair07",
+          "label": "07 · 💍 性感情趣"
+        },
+        {
+          "value": "hair08",
+          "label": "08 · 🏖️ 度假户外"
+        },
+        {
+          "value": "hair09",
+          "label": "09 · 🧚 奇幻Cosplay"
+        },
+        {
+          "value": "hair10",
+          "label": "10 · 💍 项链/颈饰"
+        },
+        {
+          "value": "hair11",
+          "label": "11 · 💎 耳饰"
+        },
+        {
+          "value": "hair12",
+          "label": "12 · 💫 手部饰品"
+        },
+        {
+          "value": "hair13",
+          "label": "13 · 👣 脚部饰品"
+        },
+        {
+          "value": "hair14",
+          "label": "14 · 🌸 身体饰品（NSFW 专属）"
+        },
+        {
+          "value": "hair15",
+          "label": "15 · 日常精致"
+        },
+        {
+          "value": "hair16",
+          "label": "16 · 性感约会"
+        },
+        {
+          "value": "hair17",
+          "label": "17 · 调教情趣"
+        },
+        {
+          "value": "hair18",
+          "label": "18 · 度假海滩"
+        },
+        {
+          "value": "hair19",
+          "label": "19 · 和风浴衣"
+        },
+        {
+          "value": "hair20",
+          "label": "20 · 夜店派对"
+        }
+      ]
+    },
+    {
+      "key": "detail",
+      "step": "04",
+      "title": "瑕疵细节 · 27 类",
+      "hint": "11-瑕疵细节.md 一层全列。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "detail01",
+          "label": "01 · 手指形态"
+        },
+        {
+          "value": "detail02",
+          "label": "02 · 指甲状态"
+        },
+        {
+          "value": "detail03",
+          "label": "03 · 手部痕迹"
+        },
+        {
+          "value": "detail04",
+          "label": "04 · 手部情色化"
+        },
+        {
+          "value": "detail05",
+          "label": "05 · 脚趾形态"
+        },
+        {
+          "value": "detail06",
+          "label": "06 · 足弓·脚踝"
+        },
+        {
+          "value": "detail07",
+          "label": "07 · 足底·脚跟"
+        },
+        {
+          "value": "detail08",
+          "label": "08 · 足部痕迹"
+        },
+        {
+          "value": "detail09",
+          "label": "09 · 足部情色化"
+        },
+        {
+          "value": "detail10",
+          "label": "10 · 唾液痕迹"
+        },
+        {
+          "value": "detail11",
+          "label": "11 · 爱液痕迹"
+        },
+        {
+          "value": "detail12",
+          "label": "12 · 精液残留"
+        },
+        {
+          "value": "detail13",
+          "label": "13 · 高潮后身体状态"
+        },
+        {
+          "value": "detail14",
+          "label": "14 · 皮肤光泽"
+        },
+        {
+          "value": "detail15",
+          "label": "15 · 透光·半透明"
+        },
+        {
+          "value": "detail16",
+          "label": "16 · 反光·高光点"
+        },
+        {
+          "value": "detail17",
+          "label": "17 · 阴影·明暗交界"
+        },
+        {
+          "value": "detail18",
+          "label": "18 · 次表面散射（SSS 感）"
+        },
+        {
+          "value": "detail19",
+          "label": "19 · 年代风格"
+        },
+        {
+          "value": "detail20",
+          "label": "20 · 画幅·构图"
+        },
+        {
+          "value": "detail21",
+          "label": "21 · 色调·后期"
+        },
+        {
+          "value": "detail22",
+          "label": "22 · 18-22岁（青春巅峰）"
+        },
+        {
+          "value": "detail23",
+          "label": "23 · 23-28岁（年轻成熟）"
+        },
+        {
+          "value": "detail24",
+          "label": "24 · 29-35岁（成熟韵味）"
+        },
+        {
+          "value": "detail25",
+          "label": "25 · 36-45岁（熟女/MILF）"
+        },
+        {
+          "value": "detail26",
+          "label": "26 · 身材体型细节（跨年龄段通用）"
+        },
+        {
+          "value": "detail27",
+          "label": "27 · 🎲 随机瑕疵生成规则"
+        }
+      ]
+    },
+    {
+      "key": "tattoo",
+      "step": "04",
+      "title": "纹身标记 · 55 类",
+      "hint": "12-纹身标记.md 一层全列。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "tattoo01",
+          "label": "01 · 📋 图案速查（AI 用 --sections \"12:图案速查\" 加载，~2KB）"
+        },
+        {
+          "value": "tattoo02",
+          "label": "02 · 🔒 核心融合（每个 prompt 必加）"
+        },
+        {
+          "value": "tattoo03",
+          "label": "03 · 🎯 场景可选（按需加 1-2 个）"
+        },
+        {
+          "value": "tattoo04",
+          "label": "04 · ❌ 负面排除"
+        },
+        {
+          "value": "tattoo05",
+          "label": "05 · 🎯 色彩×场景速配表"
+        },
+        {
+          "value": "tattoo06",
+          "label": "06 · 🔗 颜色×五大Part 推荐速配"
+        },
+        {
+          "value": "tattoo07",
+          "label": "07 · 🎨 颜色×手写字体搭配（Part 5 文字优先）"
+        },
+        {
+          "value": "tattoo08",
+          "label": "08 · 🖌️ 颜色强度调节词"
+        },
+        {
+          "value": "tattoo09",
+          "label": "09 · 🎯 双色/多色规则"
+        },
+        {
+          "value": "tattoo10",
+          "label": "10 · 💕 浪漫心形"
+        },
+        {
+          "value": "tattoo11",
+          "label": "11 · 🌸 花朵植物"
+        },
+        {
+          "value": "tattoo12",
+          "label": "12 · ⭐ 星星宇宙"
+        },
+        {
+          "value": "tattoo13",
+          "label": "13 · 🐱 可爱动物"
+        },
+        {
+          "value": "tattoo14",
+          "label": "14 · 🎀 甜美符号"
+        },
+        {
+          "value": "tattoo15",
+          "label": "15 · 💎 少女饰品感"
+        },
+        {
+          "value": "tattoo16",
+          "label": "16 · 🐍 危险诱惑"
+        },
+        {
+          "value": "tattoo17",
+          "label": "17 · 🌹 妩媚花卉"
+        },
+        {
+          "value": "tattoo18",
+          "label": "18 · 💃 身体装饰"
+        },
+        {
+          "value": "tattoo19",
+          "label": "19 · 🎱 暗示符号"
+        },
+        {
+          "value": "tattoo20",
+          "label": "20 · 🕸️ 禁忌诱惑"
+        },
+        {
+          "value": "tattoo21",
+          "label": "21 · 🔒 所有权/标记类"
+        },
+        {
+          "value": "tattoo22",
+          "label": "22 · 🐷 动物标记类"
+        },
+        {
+          "value": "tattoo23",
+          "label": "23 · ⛓️ 束缚/控制类"
+        },
+        {
+          "value": "tattoo24",
+          "label": "24 · 🩸 烙印/损伤类"
+        },
+        {
+          "value": "tattoo25",
+          "label": "25 · 🎰 服务/用途类"
+        },
+        {
+          "value": "tattoo26",
+          "label": "26 · 🔞 身体使用说明"
+        },
+        {
+          "value": "tattoo27",
+          "label": "27 · 📏 计量标记"
+        },
+        {
+          "value": "tattoo28",
+          "label": "28 · 🎯 目标/命中标记"
+        },
+        {
+          "value": "tattoo29",
+          "label": "29 · 🧬 身体改造标记"
+        },
+        {
+          "value": "tattoo30",
+          "label": "30 · 💢 使用后状态标记"
+        },
+        {
+          "value": "tattoo31",
+          "label": "31 · 🎌 特殊玩法标记"
+        },
+        {
+          "value": "tattoo32",
+          "label": "32 · 🖋️ CJK 字体风格库（每次必选1个）"
+        },
+        {
+          "value": "tattoo33",
+          "label": "33 · 🀄 书写模板（中文优先）"
+        },
+        {
+          "value": "tattoo34",
+          "label": "34 · 🔗 所有权/归属 — 你是谁的"
+        },
+        {
+          "value": "tattoo35",
+          "label": "35 · 🚽 用途/功能 — 你是干什么的"
+        },
+        {
+          "value": "tattoo36",
+          "label": "36 · 💢 侮辱/贬低 — 你算什么"
+        },
+        {
+          "value": "tattoo37",
+          "label": "37 · 💬 指令/请求 — 告诉别人怎么做"
+        },
+        {
+          "value": "tattoo38",
+          "label": "38 · 📊 状态/标签 — 你现在的状态"
+        },
+        {
+          "value": "tattoo39",
+          "label": "39 · 🔢 计数/记录 — 留下数字"
+        },
+        {
+          "value": "tattoo40",
+          "label": "40 · 📍 身体部位标注 — 这是干什么的"
+        },
+        {
+          "value": "tattoo41",
+          "label": "41 · 🗡️ CJK 下贱短语（直接写进提示词）"
+        },
+        {
+          "value": "tattoo42",
+          "label": "42 · 🔤 英文缩写（仅备选，成功率 ~50-70%）"
+        },
+        {
+          "value": "tattoo43",
+          "label": "43 · 🗺️ 位置×文字速查"
+        },
+        {
+          "value": "tattoo44",
+          "label": "44 · 🐉 和彫/极道系"
+        },
+        {
+          "value": "tattoo45",
+          "label": "45 · 🎬 AV女优常见"
+        },
+        {
+          "value": "tattoo46",
+          "label": "46 · 🌃 风俗/夜店系"
+        },
+        {
+          "value": "tattoo47",
+          "label": "47 · 🌟 偶像/艺能系"
+        },
+        {
+          "value": "tattoo48",
+          "label": "48 · 🎥 AV制作印记"
+        },
+        {
+          "value": "tattoo49",
+          "label": "49 · 最小版（仅核心融合，适合简单纹身）"
+        },
+        {
+          "value": "tattoo50",
+          "label": "50 · 标准版（推荐，加身体动态贴合）"
+        },
+        {
+          "value": "tattoo51",
+          "label": "51 · 🀄 文字版（中文手写优先）"
+        },
+        {
+          "value": "tattoo52",
+          "label": "52 · 图案类（腹部靶心 + 大腿编号）"
+        },
+        {
+          "value": "tattoo53",
+          "label": "53 · 烙印类（肩膀烙印 + 脖子齿痕）"
+        },
+        {
+          "value": "tattoo54",
+          "label": "54 · 成套标记（公共标志 + 回收标志 + 条形码）"
+        },
+        {
+          "value": "tattoo55",
+          "label": "55 · 🀄 文字类（中文手写，三处下贱标记）"
+        }
+      ]
+    },
+    {
+      "key": "props",
+      "step": "04",
+      "title": "道具宠物 · 46 类",
+      "hint": "13-道具宠物.md 一层全列。",
+      "kind": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "— 由导演代选 —"
+        },
+        {
+          "value": "props01",
+          "label": "01 · 铁律一：场景自洽"
+        },
+        {
+          "value": "props02",
+          "label": "02 · 铁律二：位置合理"
+        },
+        {
+          "value": "props03",
+          "label": "03 · 铁律三：状态交代"
+        },
+        {
+          "value": "props04",
+          "label": "04 · 铁律四：数量控制"
+        },
+        {
+          "value": "props05",
+          "label": "05 · 📳 振动棒系列"
+        },
+        {
+          "value": "props06",
+          "label": "06 · 🍆 假阳具系列"
+        },
+        {
+          "value": "props07",
+          "label": "07 · 🥚 跳蛋系列"
+        },
+        {
+          "value": "props08",
+          "label": "08 · 🔮 肛门玩具系列"
+        },
+        {
+          "value": "props09",
+          "label": "09 · 🎮 遥控器系列"
+        },
+        {
+          "value": "props10",
+          "label": "10 · 💧 润滑液系列"
+        },
+        {
+          "value": "props11",
+          "label": "11 · ⚡ 其他电动"
+        },
+        {
+          "value": "props12",
+          "label": "12 · ⛓️ 束缚系列"
+        },
+        {
+          "value": "props13",
+          "label": "13 · 👁️ 视觉剥夺系列"
+        },
+        {
+          "value": "props14",
+          "label": "14 · 🤐 言语剥夺系列"
+        },
+        {
+          "value": "props15",
+          "label": "15 · 🏏 鞭打拍击系列"
+        },
+        {
+          "value": "props16",
+          "label": "16 · 🧣 绳索系列（和风 SHIBARI）"
+        },
+        {
+          "value": "props17",
+          "label": "17 · 🦮 项圈牵绳系列"
+        },
+        {
+          "value": "props18",
+          "label": "18 · 🦶 脚镣张开系列"
+        },
+        {
+          "value": "props19",
+          "label": "19 · 📱 手机/自拍系列"
+        },
+        {
+          "value": "props20",
+          "label": "20 · 📸 相机系列"
+        },
+        {
+          "value": "props21",
+          "label": "21 · 🎥 摄像机系列"
+        },
+        {
+          "value": "props22",
+          "label": "22 · 👁️ 监控系列"
+        },
+        {
+          "value": "props23",
+          "label": "23 · 💡 补光/照明设备"
+        },
+        {
+          "value": "props24",
+          "label": "24 · 🍷 酒饮系列"
+        },
+        {
+          "value": "props25",
+          "label": "25 · 🍰 食物系列"
+        },
+        {
+          "value": "props26",
+          "label": "26 · 🚬 烟火系列"
+        },
+        {
+          "value": "props27",
+          "label": "27 · 📚 书籍文具系列"
+        },
+        {
+          "value": "props28",
+          "label": "28 · 🌸 花瓣植物系列"
+        },
+        {
+          "value": "props29",
+          "label": "29 · 🕯️ 蜡烛系列"
+        },
+        {
+          "value": "props30",
+          "label": "30 · 🧊 冰块系列"
+        },
+        {
+          "value": "props31",
+          "label": "31 · 🛏️ 枕头织物系列"
+        },
+        {
+          "value": "props32",
+          "label": "32 · 👓 眼镜系列"
+        },
+        {
+          "value": "props33",
+          "label": "33 · 🐱 猫咪系列（JAV 最高频宠物）"
+        },
+        {
+          "value": "props34",
+          "label": "34 · 🐶 狗狗系列"
+        },
+        {
+          "value": "props35",
+          "label": "35 · 🐹 小动物系列"
+        },
+        {
+          "value": "props36",
+          "label": "36 · 🐦 鸟类系列"
+        },
+        {
+          "value": "props37",
+          "label": "37 · 🐟 鱼缸系列"
+        },
+        {
+          "value": "props38",
+          "label": "38 · 🎮 游戏系列"
+        },
+        {
+          "value": "props39",
+          "label": "39 · 🎧 音频系列"
+        },
+        {
+          "value": "props40",
+          "label": "40 · 📺 屏幕系列"
+        },
+        {
+          "value": "props41",
+          "label": "41 · 💊 药物/特殊包装"
+        },
+        {
+          "value": "props42",
+          "label": "42 · 💰 金钱/证件系列"
+        },
+        {
+          "value": "props43",
+          "label": "43 · 🧹 日用杂物"
+        },
+        {
+          "value": "props44",
+          "label": "44 · 技巧一：道具叙事链"
+        },
+        {
+          "value": "props45",
+          "label": "45 · 技巧二：道具情绪色温"
+        },
+        {
+          "value": "props46",
+          "label": "46 · 技巧三：道具与液体联动"
+        }
+      ]
+    },
+    {
+      "key": "angle",
+      "step": "03",
+      "title": "角度夸张程度",
+      "hint": "1 标准分镜 → 5 极限张力机位。不想管就留在「不指定」。",
+      "kind": "chips",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": "不指定"
+        },
+        {
+          "value": "1",
+          "label": "1 · 标准"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3 · 明显"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        },
+        {
+          "value": "5",
+          "label": "5 · 极限"
+        }
+      ]
+    },
+    {
+      "key": "inputMode",
+      "step": "04",
+      "title": "输入模式",
+      "hint": "按你手里的素材选——纯文字，或者首帧 / 尾帧 / 全参考。",
+      "kind": "cards",
+      "default": "T2VA",
+      "options": [
+        {
+          "value": "T2VA",
+          "label": "T2VA · 纯文字",
+          "desc": "没有图：从文字写出完整音画时间线。",
+          "badge": "默认"
+        },
+        {
+          "value": "I2VA",
+          "label": "I2VA · 首帧",
+          "desc": "从首帧出发，往后展开。"
+        },
+        {
+          "value": "FL2VA",
+          "label": "FL2VA · 首帧 + 尾帧",
+          "desc": "写清首尾之间的连续路径。"
+        },
+        {
+          "value": "L2VA",
+          "label": "L2VA · 尾帧",
+          "desc": "只给尾帧：倒推可信的开头，收敛到尾帧。"
+        },
+        {
+          "value": "Ref2VA",
+          "label": "Ref2VA · 全参考",
+          "desc": "图 / 视频 / 音频都当参考，六段式写。"
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "step": "04",
+      "title": "联网研究",
+      "hint": "允许 = 按 scene-research 先核查、定向补查；不允许 = 研究受限流程，如实标注。",
+      "kind": "chips",
+      "default": "allow",
+      "options": [
+        {
+          "value": "allow",
+          "label": "允许联网（默认）"
+        },
+        {
+          "value": "forbid",
+          "label": "禁止联网"
+        }
+      ]
+    },
+    {
+      "key": "duration",
+      "step": "05",
+      "title": "时长",
+      "hint": "H3 单段 4–15 秒，整数。",
+      "kind": "range",
+      "min": 4,
+      "max": 15,
+      "default": 10,
+      "unit": "秒",
+      "increment": 1
+    },
+    {
+      "key": "shots",
+      "step": "05",
+      "title": "镜头数量",
+      "hint": "0 = 让 AI 按故事与时长自主决定（1–20）；1 = 无切镜的一镜到底；n = 严格 n 镜。",
+      "kind": "range",
+      "min": 0,
+      "max": 20,
+      "default": 0,
+      "unit": "镜",
+      "increment": 1
+    },
+    {
+      "key": "aspect",
+      "step": "05",
+      "title": "画幅",
+      "hint": "默认 16:9。",
+      "kind": "chips",
+      "default": "16:9",
+      "options": [
+        {
+          "value": "16:9",
+          "label": "16:9 横屏"
+        },
+        {
+          "value": "9:16",
+          "label": "9:16 竖屏"
+        },
+        {
+          "value": "1:1",
+          "label": "1:1 方形"
+        },
+        {
+          "value": "2.39:1",
+          "label": "2.39:1 宽银幕"
+        }
+      ]
+    },
+    {
+      "key": "music",
+      "step": "05",
+      "title": "配乐",
+      "hint": "默认无配乐。",
+      "kind": "chips",
+      "default": "none",
+      "options": [
+        {
+          "value": "none",
+          "label": "无配乐"
+        },
+        {
+          "value": "has",
+          "label": "有配乐"
+        }
+      ]
+    },
+    {
+      "key": "deliver",
+      "step": "05",
+      "title": "交付形式",
+      "hint": "默认交付纯提示词 .txt，回复给链接 + 实测字符数。",
+      "kind": "chips",
+      "default": "txt",
+      "options": [
+        {
+          "value": "txt",
+          "label": "纯提示词 .txt（默认）"
+        },
+        {
+          "value": "chat",
+          "label": "聊天正文"
+        },
+        {
+          "value": "cn",
+          "label": "中文分镜 + 提示词"
+        }
+      ]
+    }
+  ],
+  "focusOptions": [
+    "运镜",
+    "动作调度",
+    "光色",
+    "表演",
+    "剪辑节奏",
+    "构图",
+    "节奏",
+    "前戏铺垫",
+    "抽水声",
+    "体液细节",
+    "失控表情"
+  ],
+  "presets": [
+    {
+      "id": "auto",
+      "name": "省心 · 全自动",
+      "note": "什么都不设：L5 默认强度，其余交给 director-assistant 按素材自己定。",
+      "values": {
+        "goal": "new",
+        "heat": "L5",
+        "tier": "live",
+        "duration": 10,
+        "shots": 0,
+        "angle": "auto",
+        "aspect": "16:9",
+        "music": "none",
+        "inputMode": "T2VA",
+        "research": "allow",
+        "deliver": "txt"
+      }
+    },
+    {
+      "id": "exhibit",
+      "name": "01 展览系（L2 · 单人）",
+      "note": "展览系：室内私密 × 人妻/出轨 × 女仆或 OL × 受控 nudity 展示 × 和服半褪 × 害羞 × 中景平视 × 暖调侧光。",
+      "values": {
+        "heat": "L2",
+        "scene": "scene01",
+        "theme": "theme01",
+        "persona": "persona04",
+        "play": "play01",
+        "wardrobe": "wardrobe28",
+        "expression": "expression01",
+        "shot": "shot01",
+        "light": "light04"
+      }
+    },
+    {
+      "id": "hand",
+      "name": "02 手忙系（L5 · 单人）",
+      "note": "手忙系：室内私密 × 素人/女友 × 大学生 × 外部生殖器刺激 × 睡衣半解 × 咬唇 × 特写俯拍 × 窗边自然光。",
+      "values": {
+        "heat": "L5",
+        "scene": "scene01",
+        "theme": "theme07",
+        "persona": "persona18",
+        "play": "play07",
+        "wardrobe": "wardrobe30",
+        "expression": "expression18",
+        "shot": "shot02",
+        "light": "light04"
+      }
+    },
+    {
+      "id": "toy",
+      "name": "03 玩具系（L4→L6）",
+      "note": "玩具系：先 L4 极简遮挡、玩具在身侧（还未用）；要插入再手动把强度调到 L6。",
+      "values": {
+        "heat": "L4",
+        "scene": "scene01",
+        "theme": "theme07",
+        "play": "play09",
+        "nude": "nude04",
+        "props": "props05",
+        "expression": "expression03"
+      }
+    },
+    {
+      "id": "pair",
+      "name": "04 双人系（L6）",
+      "note": "双人系：明确插入 · 双人 · 六种 pose family 选一 · 表情流变 · 电影感布光。",
+      "values": {
+        "heat": "L6",
+        "scene": "scene01",
+        "theme": "theme01",
+        "play": "play12",
+        "expression": "expression03",
+        "light": "light02",
+        "shot": "shot02",
+        "angle": "3"
+      }
+    },
+    {
+      "id": "multi",
+      "name": "05 多人系（L7）",
+      "note": "多人系：3P 专项 + 多人多露部位 + 三人手部协作，用中宽景。",
+      "values": {
+        "heat": "L7",
+        "scene": "scene01",
+        "theme": "theme15",
+        "play": "play17",
+        "shot": "shot01",
+        "angle": "3"
+      }
+    },
+    {
+      "id": "rough",
+      "name": "06 粗暴系（原级 + Overlay）",
+      "note": "原级 L3–6 底线不动，只加合意粗暴叠层 4 类：乳夹 / 拍打 / 轻鞭 / 紧缚；只留暂时表面痕。",
+      "values": {
+        "heat": "L5",
+        "overlay": "rough",
+        "play": "play14",
+        "expression": "expression06"
+      }
+    }
+  ],
+  "labels": {
+    "goalScope": {
+      "new": "全新稿：从故事或梗概出发，按 director-assistant 的完整流程设计叙事、镜头与提示词。",
+      "adapt": "已有剧本 / 分镜转写：照原文转为 H3 视频提示词，不改原文事实。",
+      "refine": "保留骨架的优化：不换骨架、不暗删动作 / 数值 / 朝向 / 材质 / 图号，只把拍法与质感做对。",
+      "redesign": "重新设计：叙事组织和调度全部重来，不靠改名词冒充新方案。",
+      "patch": "局部修改：只改点名处，其他一字不动。",
+      "continuity": "连续性修复：只修点名接点，其他一字不动。",
+      "vfx": "特效升级：只升级特效，不把角色改成真人。"
+    },
+    "tierLine": {
+      "cg3d": "默认 3DCG 档（FFVII REMAKE 严格 CG 档）",
+      "toon": "游戏内三渲二实机建模档（《鸣潮》《绝区零》《崩坏：星穹铁道》实机 3D 模型风格）",
+      "live": "真人电影档（ARRI Alexa 65 / 35mm 胶片·去饱和·FACS 内敛多拍微表情）"
+    },
+    "inputModeLine": {
+      "T2VA": "T2VA · 纯文字 → 完整音画时间线",
+      "I2VA": "I2VA · 首帧 → 往后展开",
+      "FL2VA": "FL2VA · 首帧 + 尾帧 → 写清中间连续路径",
+      "L2VA": "L2VA · 尾帧 → 倒推可信开头并收敛到尾帧",
+      "Ref2VA": "Ref2VA · 全参考（图 / 视频 / 音频）→ 六段式"
+    },
+    "inputNeeds": {
+      "T2VA": "不用素材",
+      "I2VA": "需要 图1 = 首帧",
+      "FL2VA": "需要 图1 = 首帧，图2 = 尾帧",
+      "L2VA": "需要 图1 = 尾帧",
+      "Ref2VA": "需要写明 图N / 视频N / 音频N 各是什么"
+    },
+    "heatLine": {
+      "L1": "L1 · 暗示着装 Suggestive Clothing",
+      "L2": "L2 · 裸体或部分裸露 Nude or Partial Nude",
+      "L3": "L3 · 明确展示 Explicit Display",
+      "L4": "L4 · 玩具即将使用 Toy Anticipation or Implied Play",
+      "L5": "L5 · 明确外部刺激 Explicit External Stimulation",
+      "L6": "L6 · 明确插入 Explicit Penetration",
+      "L7": "L7 · 多人复合 Complex Partnered or Multi-Adult Act"
+    },
+    "heatDesc": {
+      "L1": "内衣、薄纱、敞开的外袍、微比基尼、围裙、丝袜、乳胶；靠贴合、透、姿态、眼神。",
+      "L2": "全裸或衣料移开后露胸、臀、生殖器；只摆姿势，无玩具接触、无性行为。",
+      "L3": "解剖无遮挡，主动展示：开腿、镜子、自拍、近景、公共风险。",
+      "L4": "成人玩具或场景道具在身侧 / 衣下 / 旁边，还没用（暗示、即将）。",
+      "L5": "手指、震动棒、花洒、夹子、磨蹭表面等明确接触：说清谁的手、触点、力度、反应；不推断插入。",
+      "L6": "明确插入：假阳具、肛塞、珠串、阴茎、绑带、幻想附肢 / 机器；说清双方、类型、方向、还剩多少、姿势。",
+      "L7": "两人或以上，多动作；先固定每个人的位置和角色，每人一个主动作。"
+    }
+  }
+}

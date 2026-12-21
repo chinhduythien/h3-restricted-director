@@ -1,0 +1,424 @@
+{
+  "name": "h3-prompt-master",
+  "version": "1.0.0",
+  "date": "2026-12-21",
+  "fileCount": 83,
+  "totalBytes": 702514,
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "bytes": 232,
+      "sha256": "9fa7c899b2d3858e9d90e841b411d73bd6eaff5e803b88b0b96c8264dad92e68"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "bytes": 203,
+      "sha256": "a6968e42569e596578ea48197f673462f3d57bb54a6b18b33873c66122110cd7"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "bytes": 142,
+      "sha256": "82f4c164d8af725c1241b74eb23028757e51ebbc60d0fb47d7bdc96f7096a481"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 158,
+      "sha256": "420700906ee9253962df2f84de1d255213377acf10c959bc57ec7b29e91aa4f0"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/acting-library.md",
+      "bytes": 13389,
+      "sha256": "0f601012f223b170017ff2534fc31617b25fa306f3ae251ddd1476f048159451"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/acting-performance.md",
+      "bytes": 12364,
+      "sha256": "b486dbe6b0bc23da0ebc9e06c066d333166aed341a08a7ff5cdd80a3d91f2f1f"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/aesthetic-benchmark.md",
+      "bytes": 4875,
+      "sha256": "f18b77d76cd9d7d1976cb7939e5e1420f2b52147116013c24e1f73106343fe5d"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/aesthetic-examples.md",
+      "bytes": 8539,
+      "sha256": "79468f0131ab6e62f0da1105501dad911ac156332c135105a16372692558ae30"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/art-direction.md",
+      "bytes": 5344,
+      "sha256": "49c024b5b0714314b0b7a1b68ae5c2debee0ba1790ef6ce0a76f456f8c84a5e0"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/camera-controls.md",
+      "bytes": 4365,
+      "sha256": "9cf77b890986472b7c818830dbc3d76a978906d11d629ed0f271c22826321d74"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/cg-look.md",
+      "bytes": 29318,
+      "sha256": "be6fce42525a4e2432584ca14d41c53f0d757fe33ca64f5d8ed2d2b923aed7da"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/continuity-ledger.md",
+      "bytes": 20785,
+      "sha256": "c16691820f420964d11c19fac67af571a7e47cb74146a652b2231a9452d6d348"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/film-grammar.md",
+      "bytes": 5591,
+      "sha256": "25632d84852de1c0615c5bf0bf0de599becc44e5502a531377d6fc3c7ede7598"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/h3-delivery.md",
+      "bytes": 13641,
+      "sha256": "8ede6e8c3e701440161a15fe05dbde951d3f7c69833f590e069705ebf53000c8"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/look-vocabulary.md",
+      "bytes": 16714,
+      "sha256": "b2da1c505d5652e3a7c5ee8bb8642d359b61462929ae3908c78ece4ad5cd8b50"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/quality-gate.md",
+      "bytes": 10124,
+      "sha256": "13ead2760d6c53b1dc2316dcda2929e534305d3bc13a947210ab728f8f533895"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/rhythm-camera.md",
+      "bytes": 11451,
+      "sha256": "b4989ca62f1b29378f8de636c16dc5ca9c9c5a901fd9f743bdfba2f5a11bbdc7"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/scene-playbooks.md",
+      "bytes": 22179,
+      "sha256": "c3d5bf3568e6f2c9ec9388fd773ebfc1b1206f0dfd8d6b90554cf93e0e5990fd"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/scene-research.md",
+      "bytes": 8230,
+      "sha256": "af50d06f9db9bf180ff33c5a2f96c720e46ee37b9b89144b6365d6a379e49982"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/sources.md",
+      "bytes": 8721,
+      "sha256": "e492f2672d8cb77c0c90b9d7c42ac30770cbb8540bbc7afe760df94d4d7b7b02"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/vfx-design.md",
+      "bytes": 11655,
+      "sha256": "006e7ade79e2f87c51ebdde57e1cfa6e036f234eafacb0827eca5785b518073a"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/vfx-families.md",
+      "bytes": 17896,
+      "sha256": "65fb02718113c9d35c0a5d20d0ff35fff36517d945b0a0ba1a73361294eac365"
+    },
+    {
+      "path": "assets/director-assistant-V2/references/vfx-sources.md",
+      "bytes": 9798,
+      "sha256": "338e53555ea5c412fc4eab989ab9628749f31952dfa8a8167f4704417c5b6b18"
+    },
+    {
+      "path": "assets/director-assistant-V2/SKILL.md",
+      "bytes": 19525,
+      "sha256": "600f83ea78f19587b82d8881b0a3f43c8bebb36da077f2bfad98412734cdeb00"
+    },
+    {
+      "path": "assets/h3-brief-selector/app.py",
+      "bytes": 14783,
+      "sha256": "4c78a884320e777c67241b8ebd0c8363d3f0d97c56ee5029d853f9d1ce799e56"
+    },
+    {
+      "path": "assets/h3-brief-selector/composer.py",
+      "bytes": 11063,
+      "sha256": "8d842079e7bf551468c0318740ba42db14eaf2c5660b03b9d42817e02b314a29"
+    },
+    {
+      "path": "assets/h3-brief-selector/data/options.json",
+      "bytes": 104282,
+      "sha256": "1e43b7aeb88d1ea5a7bdac611a48436885e750bdf6fccda1fd25859640785183"
+    },
+    {
+      "path": "assets/h3-brief-selector/ENGINEERING.md",
+      "bytes": 3978,
+      "sha256": "94a88cd57c9fc48c4eea9b0eded384643d30c020c57b24c63756af1d5944614d"
+    },
+    {
+      "path": "assets/h3-brief-selector/exports/H3-午后书房·手忙系L5-20261220-235506.txt",
+      "bytes": 2086,
+      "sha256": "8d14c82e2aa18ef7865a46fa8cb9da215b9577a3f4e802fdc37091354861f371"
+    },
+    {
+      "path": "assets/h3-brief-selector/exports/H3-酒店套房·双人系L6-20261220-235507.txt",
+      "bytes": 1936,
+      "sha256": "c5ee8e8d9150ffca97c9d568fa66c19b1281fb8bd8cd4f7b0fbfdbcd6378b704"
+    },
+    {
+      "path": "assets/h3-brief-selector/exports/H3-雨夜天台·展览系L2-20261220-235504.txt",
+      "bytes": 2038,
+      "sha256": "fb5970567db0d257e47d60cabf33c8c590f2f7bc041e127a81818ef040611433"
+    },
+    {
+      "path": "assets/h3-brief-selector/install_shortcut.vbs",
+      "bytes": 2100,
+      "sha256": "b7a065c340e92371a47cd65b5a1731fe3fa9d8b81ab62a2fbff5a113aff40d08"
+    },
+    {
+      "path": "assets/h3-brief-selector/launcher.vbs",
+      "bytes": 3220,
+      "sha256": "19fb54659e4b46c8d2a50e70c17eb6b6445f08d04d3d788d92691428c25a1474"
+    },
+    {
+      "path": "assets/h3-brief-selector/QA.md",
+      "bytes": 3529,
+      "sha256": "3a04f512e31675de32e3a0d49a5837a8c342816181914bc4712a822dc8fda0ee"
+    },
+    {
+      "path": "assets/h3-brief-selector/README.md",
+      "bytes": 5710,
+      "sha256": "66964a90828655c1773d099788b6a336087d8c1e2f3c0d9c7a94359e7a608ae0"
+    },
+    {
+      "path": "assets/h3-brief-selector/runtime-path.txt",
+      "bytes": 85,
+      "sha256": "6719bfab6615d31674e773a12c40450fc39c57e943008f1d79902125113804cb"
+    },
+    {
+      "path": "assets/h3-brief-selector/tests/browser_smoke.mjs",
+      "bytes": 6802,
+      "sha256": "22df82f84fe4b83c253245df971be22dc80a3bf5bd83c25a6f5959fcbfb13e55"
+    },
+    {
+      "path": "assets/h3-brief-selector/tests/selfcheck_three.mjs",
+      "bytes": 7471,
+      "sha256": "551971bb0d5fc860a424de77492bb13eb582335721082d73fe8bdb38aa8a0851"
+    },
+    {
+      "path": "assets/h3-brief-selector/tests/test_composer.py",
+      "bytes": 11485,
+      "sha256": "c8baea660e2dbd44a6d7675b3e77308d4db4574e404d7769705e87db0087654d"
+    },
+    {
+      "path": "assets/h3-brief-selector/tools/bench.py",
+      "bytes": 1280,
+      "sha256": "8b47bad6d390f251436fdd9236d5dc74450367410c8308526faa34ca076c297c"
+    },
+    {
+      "path": "assets/h3-brief-selector/tools/make_icon.py",
+      "bytes": 1353,
+      "sha256": "34e0f98878c0f6d8329a10cb2be7832e7884c7384e8e83597fec2e1c9c3dd8ca"
+    },
+    {
+      "path": "assets/h3-brief-selector/uninstall_shortcut.vbs",
+      "bytes": 1204,
+      "sha256": "998ed4fae4dfd61cb9071cd75ff5293ac00f34636696344f0e5ab0bf81e507f2"
+    },
+    {
+      "path": "assets/h3-brief-selector/web/app.css",
+      "bytes": 18050,
+      "sha256": "e9ea81a6db8a2dc97b0cfef82240e66dcf23ce37a2e8d20f500caa908ca6b157"
+    },
+    {
+      "path": "assets/h3-brief-selector/web/app.js",
+      "bytes": 23427,
+      "sha256": "98ee38667516d8eafdba25080eb1550140f5b55f6cac001ead546f7afe700f5c"
+    },
+    {
+      "path": "assets/h3-brief-selector/web/favicon.svg",
+      "bytes": 461,
+      "sha256": "e48d60d356407d5a52258ce6b3188d14516be9d0bafea8dc4d6b18987eed461b"
+    },
+    {
+      "path": "assets/h3-brief-selector/web/icon.ico",
+      "bytes": 20325,
+      "sha256": "95f49cad8e30b3d27421befa4c442476259e06df014929b1f94db12c4cf4eb62"
+    },
+    {
+      "path": "assets/h3-brief-selector/web/icon.png",
+      "bytes": 4054,
+      "sha256": "8471b6d7502a7f4ccf8e88dc9d836da067b57683cde7769032516198144ee49b"
+    },
+    {
+      "path": "assets/h3-brief-selector/web/index.html",
+      "bytes": 5053,
+      "sha256": "c867a163274cc4d56f26e18c59a94ecb908301b0eaa73970c473c04b9d6d850f"
+    },
+    {
+      "path": "assets/h3-prompt-writing/agents/openai.yaml",
+      "bytes": 240,
+      "sha256": "7770c9d784b7251ab882ee29a738219a3f01811e57ba7fc7822fa83eb8438c1a"
+    },
+    {
+      "path": "assets/h3-prompt-writing/references/base-en.txt",
+      "bytes": 15773,
+      "sha256": "2cfebc096a6e08370f288d468d90b60f7f9bcb938f94bf090816e910e48e75fc"
+    },
+    {
+      "path": "assets/h3-prompt-writing/references/ref-en.txt",
+      "bytes": 23553,
+      "sha256": "1e574f356716ad55612247ffb7bbccbcdb484ad96599d63c7dca1af186b1fab7"
+    },
+    {
+      "path": "assets/h3-prompt-writing/SKILL.md",
+      "bytes": 2623,
+      "sha256": "a7000443588ca3f145e3b3fd8900f14e0325dc460bd811268fac89a9dc8e56d0"
+    },
+    {
+      "path": "assets/限制级创作大纲-可枚举清单.md",
+      "bytes": 30825,
+      "sha256": "b856fc85a3fc32040fe7fd3285d39a8e6ab764d5fba46f15b619476438ca0616"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 531,
+      "sha256": "584f35857c3c09306279c1ec2cdc1f2f53eb82c91d719e35354faa95678cf098"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 900,
+      "sha256": "8cb3b94b41906adcb47d00b08bb4be11b13d2136a5487463166c8fffe121704d"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1086,
+      "sha256": "c07e0eadd04ab9cc95de8856a17dec26184a7ee1f396145d5d302725258100ab"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5292,
+      "sha256": "320fcf6e023e0a672a47e5062f650e27ac711cd8fa24715b314d97b1f00a8b68"
+    },
+    {
+      "path": "references/01-H3提示词写作法.md",
+      "bytes": 7786,
+      "sha256": "b25a689170233e59e801584f4195c3133bd05a7c34d20e14d323e03d34fd55c3"
+    },
+    {
+      "path": "references/02-Brief输入模板.md",
+      "bytes": 3448,
+      "sha256": "b16e7e6e08c6fe8ddde88513eabe19d426a2953b71610c8c685fd0d5ee1f26a7"
+    },
+    {
+      "path": "references/03-逐项检查清单.md",
+      "bytes": 3125,
+      "sha256": "8b093fde2daf34e81a8f1e3771cf31f6b6b9ba1a9febd45fe0b2908fa29aebb1"
+    },
+    {
+      "path": "references/04-改稿口令表.md",
+      "bytes": 3533,
+      "sha256": "f76c992317c272f2bfe66764e2e827d026d365033bbf741c2e23807993a4a7ed"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 7147,
+      "sha256": "4071711d954bceac6db88b66a4223184c175c72fbd4a7ce3034540dc5393764a"
+    },
+    {
+      "path": "VERSION.txt",
+      "bytes": 128,
+      "sha256": "311693a587ddfc3d472ab6dfba0ef4b397931d8365d4ca547f9cfcdc8fc1de28"
+    },
+    {
+      "path": "使用说明书.md",
+      "bytes": 8934,
+      "sha256": "69e1d932390ccc76dea829970b36c2618a415c7cd4bafed0dc6708cdbf7092ca"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v10-自慰旁观-15s.txt",
+      "bytes": 4210,
+      "sha256": "f46c22545b3e43827defeb0ff3c05f53b1427bc3c84c74dd593eb150e6779545"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v11-跪姿口交-15s.txt",
+      "bytes": 4082,
+      "sha256": "639948f0741c4f35f6825116b45776b1f65565f18133f838b016661504e649c0"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v12-舔乳头-15s.txt",
+      "bytes": 4637,
+      "sha256": "fe36e3e43bae8de1fb9ddf656eb86a0945b325ba4a79e87480e8d50ca3c26a5a"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v13-站立抱操-颠勺-15s.txt",
+      "bytes": 4408,
+      "sha256": "e573d3e41d0452ee24212591f021f4fe2cde098abb046460b59c6faf11fd6a83"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v14-竖屏POV-传教士-15s.txt",
+      "bytes": 3688,
+      "sha256": "d2a7e95b745fe1266de6a6f7b84400bf221a1944beedec4d3ebe2ec38380104f"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v15-竖屏POV-传教士-娇滴滴-15s.txt",
+      "bytes": 4387,
+      "sha256": "09ebbe1ed02a9ae5cf22611b3c1639a21b3ff883758fb2069c6852bfc4da9360"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v3-15s.txt",
+      "bytes": 4508,
+      "sha256": "7c9f9218e96a7926d159ac87aab296878e5ec242bac76dbc1b12eece60fece0a"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v4-女上位-15s.txt",
+      "bytes": 4611,
+      "sha256": "961c33287b889b65fa964e7d434fb55a5ed9f8941a120fd77be8e84da89d4a79"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v5-站立全裸-15s.txt",
+      "bytes": 4263,
+      "sha256": "02be1adc4b29d5a4ea888d49bbcfc9e12261e4a1adc0b51f829790800c6569d1"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v6-侧卧快插-15s.txt",
+      "bytes": 4437,
+      "sha256": "ebac7e34e5bf21eefb754d0d5fb56b35972f8132e94a4c3991f928c487a1bd45"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v7-反坐女上位-15s.txt",
+      "bytes": 4261,
+      "sha256": "6a6dce22ec7626f550650b1769d5ea711cd30a9f95485985d325f7e599c4a177"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v8-反坐女上位-自摸-15s.txt",
+      "bytes": 4305,
+      "sha256": "af8a1114ea71f64470f0a694cedaa97babbb9329c663cff4df622f8caa3e64fa"
+    },
+    {
+      "path": "示例库/H3-林小雨·酒店逆光-v9-仰卧抬腿-自摸-15s.txt",
+      "bytes": 4270,
+      "sha256": "298b0aa1e3b2b48999b8845777882c466e55805598bfb6f6d14b8caba277630e"
+    },
+    {
+      "path": "示例库/H3-林小雨·镰仓相簿-v1.txt",
+      "bytes": 5086,
+      "sha256": "a9c57cad2d1bd5dfbaa08b4b8a06cf293a5c729c3b0df18b47cb6a0889958448"
+    },
+    {
+      "path": "示例库/H3-林小雨·镰仓相簿-v2-15s.txt",
+      "bytes": 5049,
+      "sha256": "2a1099331546936f3ff3cb2082b2152f823d8a73bfd8be882e5b4ad9ff3633be"
+    },
+    {
+      "path": "示例库/林小雨·酒店逆光-来源与采用点.md",
+      "bytes": 2281,
+      "sha256": "bffc1b00f09336c704a9f3f2b3497657da7a0f2549b9c32db343ae5a39a72dca"
+    },
+    {
+      "path": "示例库/林小雨·镰仓相簿-brief.txt",
+      "bytes": 2193,
+      "sha256": "c530da2984817718194bc79234d9642f1f1ae26f01c2e1761474c62a8669aef3"
+    },
+    {
+      "path": "示例库/林小雨·镰仓相簿-反推脚本-v1.md",
+      "bytes": 3058,
+      "sha256": "d1c69471c1039fd0a22298016f23a2b77e24d13b10aa6510d430ee22cf89fc3a"
+    },
+    {
+      "path": "示例库/林小雨·镰仓相簿-来源与采用点.md",
+      "bytes": 2842,
+      "sha256": "dd2c41c8ba8b25dcf0fb261a030e027777cd7b6434883188e062d80baa3c8661"
+    }
+  ]
+}

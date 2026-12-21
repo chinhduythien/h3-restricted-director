@@ -1,0 +1,5 @@
+name: H3提示词大师
+skill: h3-prompt-master
+version: 1.0.0
+date: 2026-12-21
+package: H3提示词大师-技能包-v1.0.0.zip
